@@ -1,0 +1,32 @@
+{
+  "UnityEngine.UI.Text": ["m_Text"],
+  "UnityEngine.UI.Dropdown": ["m_Options.m_Options.*.m_Text"],
+  "TMPro.TextMeshPro": ["m_text"],
+  "TMPro.TextMeshProUGUI": ["m_text"],
+  "TextMesh": ["m_Text"],
+  "Buildable": ["title", "description"],
+  "BuildableBase": ["title", "description"],
+  "ConstructionArea": ["description", "featuredescription", "barelydoneDescription", "doneDescription", "doneWellDescription", "donePerfectDescription"],
+  "DataEntriesPanel": ["titles.*"],
+  "EmailMessage": ["subjectline", "sender", "salutation", "bodyText", "reply1", "reply2", "reply3", "reply4"],
+  "ExpandExplanation": ["explanation"],
+  "FieldContainer": ["description"],
+  "Item": ["m_Name", "description", "effectDescriptions.*"],
+  "LogEntry": ["logText"],
+  "Negotiation": [
+    "actorNameShort", "firstLine", "convOptions.*.playerline", "convOptions.*.goodresponse",
+    "convOptions.*.badresponse", "charismaPlayerLine", "charismaGoodRespone", "charismaBadResponse",
+    "goals.*", "finalresponsegood", "finalresponsebad", "bribepositive", "bribenegative", "wontbribe",
+    "bribeendpositive", "bribeendnegative", "leverages.*", "leveragesAbstract.*", "leveragesYes.*",
+    "leveragesNo.*", "insightyes", "insightno", "goalfinalresponsesgood.*", "goalfinalresponsesbad.*"
+  ],
+  "QuestEntryStateAlteration": ["newEntryText"],
+  "QuickCutsceneController": ["broadcastMessageString.*"],
+  "Researchable": ["title", "description", "finishedDescription"],
+  "RoverSurveyMessage": ["surveyMessage"],
+  "SearchableArea": ["areaName", "description", "featuredescription", "easyFoundDescription", "mediumFoundDescription", "hardFoundDescription"],
+  "SceneWarningReaction": ["nameOfTheAction"],
+  "SurveyMessage": ["surveyMessage"],
+  "TankInfoUI": ["Text"],
+  "TextReaction": ["message"]
+}

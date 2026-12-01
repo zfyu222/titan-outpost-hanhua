@@ -1,0 +1,11 @@
+{
+  "script": "latin",
+  "images": {
+    "sharedassets1.assets/133.png": {"known_text": true, "risks": ["art"]},
+    "resources.assets/470.png": {"known_text": true, "risks": ["art"]},
+    "resources.assets/1200.png": {"known_text": true, "risks": ["art"]},
+    "resources.assets/292.png": {"known_text": true, "risks": ["art"]},
+    "resources.assets/334.png": {"known_text": true, "risks": ["art"]},
+    "resources.assets/1520.png": {"known_text": true, "risks": ["art"]}
+  }
+}

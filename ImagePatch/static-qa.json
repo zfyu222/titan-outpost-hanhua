@@ -1,0 +1,313 @@
+{
+  "scope": "local_test_build",
+  "translations_sha256": "01421cb03444f1f55e21f95cc3a7f8ae024fa724ade9811b47a125c9a8ab8f95",
+  "selected_for_cleanup": 99,
+  "cleanup_refinement": 45,
+  "approved_visual_images": 29,
+  "approved_regions": 86,
+  "unique_changed_textures": 29,
+  "distinct_translated_images_without_install": 153,
+  "pending_source_dispute": [
+    {
+      "index": 29,
+      "image_id": "b2acf41b9b5b80e3ffee2565d5ff635f26e11981f90522127136f5bedd5eb98e",
+      "name": "swaybox",
+      "csv_row": 174,
+      "formal_source": "IPMS: 7",
+      "visible_source": "IPMS: ?",
+      "status": "unresolved_uninstalled"
+    }
+  ],
+  "rows": [
+    {
+      "image_id": "cb37413ae2012de9c9615be57506b815d1e0a0c549788dd7ec61cbb5c5626126",
+      "textures": {
+        "sharedassets10.assets/36.png": "Back"
+      },
+      "sha256": "764069f05ed2b07f14d8538614c18a833db7f6de003c11b434ad855ae9801506",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "返回按钮为清楚的白字，左右和上下均有余量，原白边线完整。"
+    },
+    {
+      "image_id": "f2e67e3589bc6892106eb9fe24bd8ca51c0833750f4016dee393901ae4f45879",
+      "textures": {
+        "sharedassets1.assets/232.png": "constructioninfo"
+      },
+      "sha256": "af8df401131425f02c7a53a4bd71bc0f181ab8612726bb7452418ae924def94f",
+      "regions": 4,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "四组建造数值标题可读，图标及原材料数值完整，边缘零星点无旧字轮廓。"
+    },
+    {
+      "image_id": "a85a8fdc0ecbd005f7868901c956d67c60a1c67123b1da9a884740a7092a49bd",
+      "textures": {
+        "sharedassets1.assets/203.png": "fullinterface"
+      },
+      "sha256": "38485d1d041ff26aa5a99ffb0ea85f3324729261bed263b74b5323dc9039bb69",
+      "regions": 3,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "三行标题清楚，绿色面板描边与原温度数值保留。"
+    },
+    {
+      "image_id": "bb3b58584965c43cad5b7a5c6d899cbdedca3960a08fddfe9a5e220caba8656c",
+      "textures": {
+        "sharedassets1.assets/210.png": "goals"
+      },
+      "sha256": "50ab59ac0592ee243141dfea5ab7a0b6bb817c76f11079c8679aaf481b53618e",
+      "regions": 3,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "目标、按钮和难度同原布局，字形均留在各自文字区内。"
+    },
+    {
+      "image_id": "9ceea292b2899e3d3a8447b73b8c41bcc12bffbd020a9d01ecb4e09f640ed295",
+      "textures": {
+        "resources.assets/952.png": "hediosddeskscreenemission"
+      },
+      "sha256": "8b8b5408f1afa17a4ba23976030bc6777e3e6aa189aa01359ee18aeb1456e994",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "发光层中文清楚，字起点与暗层相同，黑底无英文重影。"
+    },
+    {
+      "image_id": "905f4ccdbec5fd9fcabd8022a1e9b15822e9bdef033b87a0fd871230364f0486",
+      "textures": {
+        "resources.assets/671.png": "hesioddesksscreen1"
+      },
+      "sha256": "acdb48e140f47abcbc7eb5acf68d048f48fe2c6f2812d11ecd9e8f1d2a629ecf",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "暗色层中文采用相同字号和起点，轮廓与发光兄弟材质重合。"
+    },
+    {
+      "image_id": "26291652aad1e062ecfe00e118eb35baf5b4e1089b8bd66bc5566f2c705661d4",
+      "textures": {
+        "sharedassets1.assets/60.png": "hydorponicsseeds"
+      },
+      "sha256": "7da27d26eecb9e4e33ae2563d80efa6ddbb7e5837c44f98104c91943abd4d049",
+      "regions": 4,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "三个分类词及士气加成显示完整，图标和槽位边缘均可辨。"
+    },
+    {
+      "image_id": "223806ff4649792d8e9c40330f83955b658cda2dd932e6cbebd8b1f61486f8ac",
+      "textures": {
+        "resources.assets/454.png": "kronosstationdeskscreen"
+      },
+      "sha256": "7276306ddb24a7e558a0ad3f489de7d803a5cc3c8b4e8e4e2d36aad495bcf45f",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "空间站暗层标题保留原条纹，在原起笔位置重新排字。"
+    },
+    {
+      "image_id": "4012700ddca6518d19c46a9a91c2fcb8de86781c743609611bce203592140868",
+      "textures": {
+        "resources.assets/999.png": "kronosstationdeskscreen2"
+      },
+      "sha256": "c7330529f0cd8ab449a196bb5f547afb525c2d2b35214df95c35c7c352c81369",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "泰坦前哨站暗层文字清晰，位置同发光层，右端有余量。"
+    },
+    {
+      "image_id": "067d4d54a547016952b00e3a71a4326cf1ab05dd858ec78109b97faa6d348739",
+      "textures": {
+        "resources.assets/637.png": "kronosstationdeskscreen2emission"
+      },
+      "sha256": "005292f1cfd83147f953c7793db262f61eb19d2bfb1c70b7650083098fce9ba3",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "发光层中文与对应暗层字形同一左上像素位置，附近无原文字痕。"
+    },
+    {
+      "image_id": "59a047c6f90039249dc84a45f1166dc02110bf7a72a7496027f860596d5a47d9",
+      "textures": {
+        "resources.assets/825.png": "kronosstationdeskscreenemission"
+      },
+      "sha256": "a87ac520b22f8159242f40caff81226ebce9819fd2e0fa806d791bd054d944c6",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "空间站发光层文字与对应暗层起点重合，下沿保留原有细纹。"
+    },
+    {
+      "image_id": "ed2f24aeec588c4494aa7cbe866f6f124aeef9b7b2bacbc803949b64abb28bb6",
+      "textures": {
+        "resources.assets/1371.png": "kronosstationdeskscreenemissionkarl"
+      },
+      "sha256": "a6db7405759b76410c483fb0a4875dbab1fbf2ebc3beeb594cfe30bdd38e7fdf",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "卡尔的中文名在发光层字距均匀，字起点与暗层对应。"
+    },
+    {
+      "image_id": "9795c8d2d8d39994a42915ace48b90451fd3f31c624e285518bb9ba194fe30ca",
+      "textures": {
+        "resources.assets/1161.png": "kronosstationdeskscreenkarl"
+      },
+      "sha256": "790dd8ff068380fc531cf08e09bd5a98f8e2e74cce8fe4b2f7f3acf4831693a8",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "卡尔暗层笔画清晰，字起点与发光层一致。"
+    },
+    {
+      "image_id": "83d2827678cc3ce15bc022c4af8451a29b8615c701e2612372940695aee781dc",
+      "textures": {
+        "sharedassets1.assets/177.png": "lifesupportgenerator"
+      },
+      "sha256": "58181e4a1f15ec1fe3ac02849deab84e1cc8483f6b4668fff1d92da75e55991d",
+      "regions": 7,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "开关按钮内容清楚，闪电图标及横线布局保持。"
+    },
+    {
+      "image_id": "3505542ee23cb024f0e8e0ab5621569250f356c2508b9e9dd77c4bba76ef6d0d",
+      "textures": {
+        "sharedassets1.assets/71.png": "passtime"
+      },
+      "sha256": "600139a5ffaf719f5c3b7131d6a222c4ccb4b6039e6e24effb2c397ea18e24c0",
+      "regions": 6,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "工作时间和电源提示未裁切，前三行与加减控件保留空间。"
+    },
+    {
+      "image_id": "b305e2d55d5c76c0286483aaab88dda0106ce402a71e91b9cea83abbdf37f2f5",
+      "textures": {
+        "resources.assets/1090.png": "SecurityRoomDeskAlbedocomms"
+      },
+      "sha256": "e99864bcf1c41e5e0d7f780293b758ab5d70f451c020d2139f1429af6123d7b2",
+      "regions": 5,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "通信终端各行左接，中文及品牌署名无裁切，底图渐变保留。"
+    },
+    {
+      "image_id": "d666b3e5456bddf1f0e6ae7937d62865e07ccebf33c47eb27f2ae5fd76240aa6",
+      "textures": {
+        "resources.assets/1589.png": "SecurityRoomDeskAlbedoemission"
+      },
+      "sha256": "1dd26f81f57945dd0a324cb36749c6a55552ea099f29124248029ad1a69b8da9",
+      "regions": 5,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "通信终端发光层保持同一字型、大小和起点，黑底无英文重影。"
+    },
+    {
+      "image_id": "bc6e38451c559087a9d86cd7bc8d4a61f323ff550b3bde36ff486d949ece9fb4",
+      "textures": {
+        "sharedassets1.assets/287.png": "timeline"
+      },
+      "sha256": "a2f4abbffaea6ba779fbc9c4257237b9ef4da9b39fdb5e5e8420e0b72ede1891",
+      "regions": 3,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "时间线三组中文字距与色彩协调，右边原有日期内容保留。"
+    },
+    {
+      "image_id": "c9e1a6558d12146c32e7f09f9b1c35c1b2cd10aa83f99d0f111ce6c71afd4947",
+      "textures": {
+        "sharedassets1.assets/117.png": "work"
+      },
+      "sha256": "6b32118e2379c1a04becac9d3e529311e17520c89ac1ad35e6908eef85102d56",
+      "regions": 3,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "首行和建造按钮可读，第三行中文字与勾选方框留有间隙。"
+    },
+    {
+      "image_id": "c989d9ca9979599989a87a0f25dcb9d5dfe14aa01494c98907da1cb8514df5ad",
+      "textures": {
+        "sharedassets1.assets/153.png": "actionpanel"
+      },
+      "sha256": "ab7f05be5534366eea632e27d9d30542be2066ded64ce469ca18664e391b308f",
+      "regions": 4,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "短标签使用暖黄、续航状态保持浅绿；四行左对齐，背景少量孤立点无可读英文。"
+    },
+    {
+      "image_id": "d40d6471598c610bd47fb37fad57b64a39af8242fc0c802c4ee8d17f7843ad83",
+      "textures": {
+        "sharedassets1.assets/211.png": "bribe"
+      },
+      "sha256": "7677e1f333380cfa1c54a4cd9257e903b6feee0665b7290836de450c29d653ac",
+      "regions": 11,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "贿赂窗口中的文本和金额按各自字号排版，数字、确认按钮及控件完整。"
+    },
+    {
+      "image_id": "d2e6353ee32cd81f880d425fd9e09dcc972b188bf439b0c10cedd131e3f7f25d",
+      "textures": {
+        "sharedassets1.assets/294.png": "equipment"
+      },
+      "sha256": "f38ee4b8fc9a0544892b72cd66c37db36816d0a68aa9997b3783691f89469f08",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "T1 字母数字与防寒服名称完整，亮度接近原标签，未挡顶部边框。"
+    },
+    {
+      "image_id": "6f31fe75afdde8bb89b86553a4f25d95ab7737af622bc8485dd2123e1295adf2",
+      "textures": {
+        "sharedassets1.assets/113.png": "generatorstats"
+      },
+      "sha256": "8e6829bd6ad2a7a87c31c39887e54b04194cc114231972152989e8aa22be8129",
+      "regions": 3,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "发电机三列标题缩小后仍清晰，原读数和上缘未受遮挡。"
+    },
+    {
+      "image_id": "88944508151fe91b8fe29cb7cfd8a21fabd0ec3741470ca4062a495f0fdfbbaf",
+      "textures": {
+        "sharedassets1.assets/75.png": "hydroponicsspecial"
+      },
+      "sha256": "fb7ce2247de924556c4b90b1524305eade1a39e17bfb927df4544f0078806289",
+      "regions": 5,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "咖啡、消耗与效果分行清晰，餐具与豆子图标未受遮挡，残余只有孤立像素。"
+    },
+    {
+      "image_id": "41422cadee3f2ea2439704ef43c5002f9eea603930c9ab7529193db936e104e4",
+      "textures": {
+        "sharedassets1.assets/105.png": "lowerleft"
+      },
+      "sha256": "6b982a904c54a2777b8db38a2c381317fe9fdbe7b0693855b7de8deb2f919027",
+      "regions": 5,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "地形选项的黄色文字清楚，原按钮居中，勾选区与图形三角完整。"
+    },
+    {
+      "image_id": "8847b57744ee8350d136973e5e86085535777693ed3f7cc2c1a63492c016c9a3",
+      "textures": {
+        "sharedassets1.assets/37.png": "portrait"
+      },
+      "sha256": "c3123f477fcb4ac6532db513d480a7b353c5a2113474c68675aade472a99d391",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "警惕二字采用较高对比，按钮上方边线无裁切。"
+    },
+    {
+      "image_id": "148b2d2571b8eceef9816c3604051eccca5a4cca4d657181c997974929e988fe",
+      "textures": {
+        "sharedassets1.assets/79.png": "roverpower"
+      },
+      "sha256": "afb3983cadb3c95636429697b4622ee1ff998a54aec17d1c7d608f3aaf7a7d93",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "电力二字在按钮内居中，深色底纹及顶边完好。"
+    },
+    {
+      "image_id": "962ae2b6f7de9e0e1f1c2ff8a6f99ddd1db6d99f03b2f5cdb65f77a25334a9fa",
+      "textures": {
+        "sharedassets1.assets/269.png": "rovertsuit"
+      },
+      "sha256": "0d33b1b19f22bd04d5de6193e29242b92275f28c96bf5cd17ae618d5d1253624",
+      "regions": 2,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "电池比例值、图标与勾选框完整，中文各就原位且未裁切。"
+    },
+    {
+      "image_id": "514cc0cf9b138700f90fe7c0ef1aaab51e51b325e83ab09435f06031bd06f86b",
+      "textures": {
+        "sharedassets1.assets/158.png": "timedistancepanel"
+      },
+      "sha256": "bcbe725e5f48a007fb877f00c1b606940839cd090204cf06f8a4f9de083e1bf0",
+      "regions": 1,
+      "font_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "visual_evidence": "短句增亮后易辨，与原时间和勾选框位置互不遮挡。"
+    }
+  ]
+}

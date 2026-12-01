@@ -1,0 +1,12 @@
+[
+  "logo2",
+  "(lowerleft|upperleft|upperright|lowerright|leftbuttons|fullinterface|personalinterface)",
+  "(generatorstats|work|swaybox|riskreward|locationinfo|actionpanel|timedistancepanel|stock|lifesupportgenerator|goals|rovertsuit|roverpower|equipment|portrait|passtime)",
+  "(bribe|waypoints|leverage|timeline|charmhelp|droneinfo|constructioninfo)",
+  "(hydroponicsfoodprod|hydorponicsseeds|hydroponicsspecial)",
+  "(Screen_01|Screen_02|Screen_04|ResearchScreenSprite|InfoBoard4|InfoBoard7|Enceladusschematic2513)",
+  "(SecurityRoomDeskAlbedocomms|SecurityRoomDeskAlbedoemission|upper panel 2|upperpanelemission)",
+  "(kronosstationdeskscreen(?:karl|2)?|kronosstationdeskscreen(?:2)?emission(?:karl)?|hesioddesksscreen1|hediosddeskscreenemission)",
+  "Screen[0-3][0-9]",
+  "(Back|relaystuff|JammerActive|JammerActiveEM|ElevatorBaseMapDif|ElevatorBaseMapDifrover|elevatorbasemap2|elevatoremission)"
+]

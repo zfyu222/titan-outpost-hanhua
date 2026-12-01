@@ -1,0 +1,7 @@
+/Game/
+/Work/
+/Dispatch/Files/
+/Dispatch/*.zip
+/titan-outpost_text.csv
+/titan-outpost_images_text.csv
+__pycache__/

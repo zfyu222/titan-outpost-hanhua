@@ -1,0 +1,273 @@
+{
+  "exe": "TitanOutpost.exe",
+  "exe_sha256": "290aa76b7a4cd4cd943ebd3053d713a5ba520802da537c0577694eb487e9a904",
+  "steam_app_id": "944180",
+  "strict_original_hashes": true,
+  "originals": [
+    {
+      "path": "TitanOutpost_Data/level0",
+      "sha256": "ed0af318fb4cebe6b90c62286a35da6ed3b7eb94e1ef7266b48f51426d9c7821"
+    },
+    {
+      "path": "TitanOutpost_Data/level1",
+      "sha256": "fc2ca680c8487c4b08adf70f6fa76b53e7cd082e04d4a3c22ac69df7c6ccbe7d"
+    },
+    {
+      "path": "TitanOutpost_Data/level10",
+      "sha256": "b93c0ea8af4086d9c667a068485dca127e19627ee5f2f4a1c88f7682c1a0eed0"
+    },
+    {
+      "path": "TitanOutpost_Data/level11",
+      "sha256": "bcda859327a116ec494b6c861a360bfc07d079ad615efe0f92b207b01fa4a877"
+    },
+    {
+      "path": "TitanOutpost_Data/level12",
+      "sha256": "3b9c9ce640af95921f563194ccb15927914080db82b175adc8c096f745ec9a94"
+    },
+    {
+      "path": "TitanOutpost_Data/level15",
+      "sha256": "6451975e3980d48353a48d76b34423ad3a607f5fe6d619574234f5413a784db1"
+    },
+    {
+      "path": "TitanOutpost_Data/level16",
+      "sha256": "1cb0c81402b472c9e3df64e1b79b1122d95199f3be0be680c62c8fe1e866cdfe"
+    },
+    {
+      "path": "TitanOutpost_Data/level17",
+      "sha256": "e033c37de1a096853056253687aa118aeeeb70dda065662934cf0252804d7f61"
+    },
+    {
+      "path": "TitanOutpost_Data/level18",
+      "sha256": "a59604b6a763fca6e8814d7a06091624d50e32a283fee46bf260b51368fe917d"
+    },
+    {
+      "path": "TitanOutpost_Data/level19",
+      "sha256": "0e045b3e21a3c3f4db8ac2093bf1bfab7da32c27b0231a2a8bc010f8b1473094"
+    },
+    {
+      "path": "TitanOutpost_Data/level2",
+      "sha256": "0025d60e17c05b805e7630495a8387be5cf84eb22cea5e138568288e949403b7"
+    },
+    {
+      "path": "TitanOutpost_Data/level20",
+      "sha256": "6b18c1f9afebe371ec5c9a5c9ce1dc7f450356f03207eab75574e27fa1175f39"
+    },
+    {
+      "path": "TitanOutpost_Data/level21",
+      "sha256": "286fc52f3a76fafbfe09e9352e3a901c6a90e36dbefa45b077f1b2cb78616c5b"
+    },
+    {
+      "path": "TitanOutpost_Data/level22",
+      "sha256": "e0775bac84865bcf35283e13ccdef32f094c234007ae77cc1c932461e3b5c953"
+    },
+    {
+      "path": "TitanOutpost_Data/level23",
+      "sha256": "7b7c14ad9075f132f7327f18d63c80809b0e5fbf3251630c1626ed061bdf3632"
+    },
+    {
+      "path": "TitanOutpost_Data/level24",
+      "sha256": "2bc0b9d9535136c0caa0782c26f3d2fe509e8a49719a79c4145e83e2745a32cf"
+    },
+    {
+      "path": "TitanOutpost_Data/level25",
+      "sha256": "9f20d8f47d43510e7402279e1a044eec738ce0e209650db266d2825465e83e7f"
+    },
+    {
+      "path": "TitanOutpost_Data/level26",
+      "sha256": "449037a10b0127fc68cddb4b61d20ba03030de2a9622495a413e5c5fd222ce15"
+    },
+    {
+      "path": "TitanOutpost_Data/level27",
+      "sha256": "7b072a84ef2640ccb47b895c0f419b4247fd797686d38a9047081e98f7114297"
+    },
+    {
+      "path": "TitanOutpost_Data/level28",
+      "sha256": "6be44ec3b52153c802be7fe8c305fa1b896400bf29c921388ea8cbcaa16d4558"
+    },
+    {
+      "path": "TitanOutpost_Data/level29",
+      "sha256": "d29e9e958dbc5b823790a4fa3a04b3179cb0b5fc9d68f1aee50ff71ed289fed6"
+    },
+    {
+      "path": "TitanOutpost_Data/level3",
+      "sha256": "a5b2e6a6703e7c5dfd798cffac83a103ca0a98b936a936612be7550d5398e9cd"
+    },
+    {
+      "path": "TitanOutpost_Data/level30",
+      "sha256": "f5113bf9930fc45a9b5325eb28bdd3e93857ad8d6e8790d176105dd8c2fdade1"
+    },
+    {
+      "path": "TitanOutpost_Data/level31",
+      "sha256": "e31090d4b776e4156db6142857a4e7df4fe10ccb86b1398b3cd448be2de5ae45"
+    },
+    {
+      "path": "TitanOutpost_Data/level32",
+      "sha256": "fa4d5f281965fd961472630303549737b128c91796d2325da8c01cd29e98bcaa"
+    },
+    {
+      "path": "TitanOutpost_Data/level33",
+      "sha256": "7941b027bac74864b0023fbc78237bc68ab456917df0f2decd5bd6f92d68cb86"
+    },
+    {
+      "path": "TitanOutpost_Data/level34",
+      "sha256": "516d0f21fe02665c000003aa95af169c6d4170c37a0ef1794c104a488a9b14f4"
+    },
+    {
+      "path": "TitanOutpost_Data/level35",
+      "sha256": "e7b9beb9911a2f9bdf3a593f80b1514b069c18b92727d06721dd7f3729aaeba5"
+    },
+    {
+      "path": "TitanOutpost_Data/level36",
+      "sha256": "7928779bc933447519d23af9149774aee3ac6e511e50b10dd911e532ed71af39"
+    },
+    {
+      "path": "TitanOutpost_Data/level37",
+      "sha256": "f543f1b8cae06167b39c35f3def1e1e54319b33f0a27b18a2c870ad6304e6477"
+    },
+    {
+      "path": "TitanOutpost_Data/level38",
+      "sha256": "95e20536b76b812225907fdf8b4e56df993bf48741667cd593283fbf2b4ae135"
+    },
+    {
+      "path": "TitanOutpost_Data/level39",
+      "sha256": "9e77afb6a8c6390bee623333fc3c1367988255694420571d84e9046a9a945eb2"
+    },
+    {
+      "path": "TitanOutpost_Data/level4",
+      "sha256": "1811f8497e1a1a3dd55b609cfa6d82d1e01615c7fc15eae70f132da28849b107"
+    },
+    {
+      "path": "TitanOutpost_Data/level41",
+      "sha256": "4796268bcaf339b0588835faedf72c52c0da8898e826341d253daf0bded248d1"
+    },
+    {
+      "path": "TitanOutpost_Data/level42",
+      "sha256": "3d4358dfd2382a6f0b1efa395cb431037bf679788dfb3472f956b65139767d49"
+    },
+    {
+      "path": "TitanOutpost_Data/level43",
+      "sha256": "3c94ddd6de3a4d54488074690fe4173d9c42a403571560b231be54e157901aba"
+    },
+    {
+      "path": "TitanOutpost_Data/level44",
+      "sha256": "97bdd13f317adf06356be1c68e9dfe72b3dc77cd4e75e9874dce2ba0b2c60018"
+    },
+    {
+      "path": "TitanOutpost_Data/level45",
+      "sha256": "40cfa350988fe4f643aa51776ad1ebac115226288c07b1e0d42bfb400cb31ca6"
+    },
+    {
+      "path": "TitanOutpost_Data/level46",
+      "sha256": "20df1f6a62b36a3740236cde5715ecbfb573b82cd523539d9a49d86e9dd95d7a"
+    },
+    {
+      "path": "TitanOutpost_Data/level47",
+      "sha256": "d7daa432faf824f77fca28d783614a1ea51ff0f6b67ee97da6f21cc505b85432"
+    },
+    {
+      "path": "TitanOutpost_Data/level48",
+      "sha256": "48a36fb14d0bd7be0a006b2d15d2e4bdfcfb3fed7f50869ac6917264cff13ba5"
+    },
+    {
+      "path": "TitanOutpost_Data/level49",
+      "sha256": "4fa5995a341ab687588049e8ab4668fd9907176cbcd4f9e923c1e1faf5c8cfe4"
+    },
+    {
+      "path": "TitanOutpost_Data/level5",
+      "sha256": "bd8471932f1c6b77753b641ae8d00d79d094538afce839dc6799e64157a60d37"
+    },
+    {
+      "path": "TitanOutpost_Data/level50",
+      "sha256": "48a36fb14d0bd7be0a006b2d15d2e4bdfcfb3fed7f50869ac6917264cff13ba5"
+    },
+    {
+      "path": "TitanOutpost_Data/level51",
+      "sha256": "1daa2ff5a2eac2b691df04c162b135cc82be5d9924cff718734adab54772a0c8"
+    },
+    {
+      "path": "TitanOutpost_Data/level52",
+      "sha256": "283219667bd23480397a9ee5ac35ae2249c53df0ad2796451f8faa58929de11c"
+    },
+    {
+      "path": "TitanOutpost_Data/level53",
+      "sha256": "94a9bafc9b6d49f234be966a6530fd46e097121c4a33e58d332b584a2d9fad16"
+    },
+    {
+      "path": "TitanOutpost_Data/level54",
+      "sha256": "233778a6482efc68e0e31c37f485f724bbaf25ba75ba4bea7a81cd0138c15df6"
+    },
+    {
+      "path": "TitanOutpost_Data/level55",
+      "sha256": "64e57dd20bbbde1b510abd1189f0e9f754b0782119549875abda7157f2a62a65"
+    },
+    {
+      "path": "TitanOutpost_Data/level56",
+      "sha256": "d323a2053cab2a51d6f44611cc1e2bfb163b708209fc6731f0989a770c6f2ec1"
+    },
+    {
+      "path": "TitanOutpost_Data/level57",
+      "sha256": "48a36fb14d0bd7be0a006b2d15d2e4bdfcfb3fed7f50869ac6917264cff13ba5"
+    },
+    {
+      "path": "TitanOutpost_Data/level58",
+      "sha256": "71b5c1746fb4b9211f64420b936435de2c7d9f1344ca92a2eef1ba7298bfef2c"
+    },
+    {
+      "path": "TitanOutpost_Data/level6",
+      "sha256": "5f86ffcfd79f5e221de36f1de475bf3431574043802b032ef34a05a237567ed9"
+    },
+    {
+      "path": "TitanOutpost_Data/level60",
+      "sha256": "b03a09d2cd57d6df59f416ae8f4337bd8ae4dc25b7e22a4ece93d6270890d2e9"
+    },
+    {
+      "path": "TitanOutpost_Data/level8",
+      "sha256": "e9010ac0e15c28e3f1bba2a5dff276b6c99573b0df10359380610570d3d20b63"
+    },
+    {
+      "path": "TitanOutpost_Data/level9",
+      "sha256": "2f4d6f1af6bc65dcd41a7c6cffa3b55da2cb61b2e93085af10a988f138adcf22"
+    },
+    {
+      "path": "TitanOutpost_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "e844ed9528f8fc6aed2684dbd853fafbdc549399e1e3f6b0f86ef1b7f22785af"
+    },
+    {
+      "path": "TitanOutpost_Data/resources.assets",
+      "sha256": "88c127d0748eb4d0caabbacb577d1a32e0208f517aa142087036a18fc1fd53f1"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets0.assets",
+      "sha256": "08325da23f15fe90de5c3d5e9599b829b424f791cef9d0bdcd713d35a65697bc"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets1.assets",
+      "sha256": "cda4a2fc4c79af85ccba5b4ce7f9634dd4c802201d9ece05a37af3e8c2d4b1e1"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets10.assets",
+      "sha256": "5142bf4315308c3e755d50ceef9fe6200225107fb513b4558436178c25bc2c4f"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets16.assets",
+      "sha256": "bd12e55c4a55c2b0a9868808181fad9da1bed3b56c711888bf68cc707738ef57"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets2.assets",
+      "sha256": "d8eb77013fcad5959aab76b1e7e6d04c051bcf127058bc125a71226b394c3b8c"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets3.assets",
+      "sha256": "150c2367ccba71b3559c7d7df78be8f01510963a4664207362f3cfe807c72a1a"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets49.assets",
+      "sha256": "9c93a7a2e6ed8cf2f6c70a98bf5f81101bc8348ffdc30dab9540e444a166570a"
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets6.assets",
+      "sha256": "8262d3fcb06768aff29928094b992c010eb8fc6d401991c99312cc420352ec75"
+    }
+  ],
+  "legacy": []
+}

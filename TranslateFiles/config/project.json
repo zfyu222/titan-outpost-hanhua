@@ -1,0 +1,18 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "English",
+  "target_language": "简体中文",
+  "style": "硬科幻角色扮演。按人物身份区分任务控制通话、日常对话和正式邮件，保留角色的幽默、犹豫和措辞差异。教程和界面动作简明，科学名词与天体地名准确统一。方括号中的技能判定、动作选项和舞台说明面向玩家，应按语境翻译。保留数值、技术代码、格式标记和已存在的中文。遇到独立的脚本拼接片段，结合方法和字段用途保留其与变量的连接关系。",
+  "placeholder_family_overrides": {
+    "square_bracket": "\\[(?:lua\\([^\\r\\n]*?\\)|var=[^\\]\\r\\n]+|/?em[1-4]|a|f|pic[ac]?=[A-Za-z0-9_]+|position\\s+\\d+)\\]"
+  },
+  "exclusions": [
+    {
+      "markers": "",
+      "regex": "NEWLINE",
+      "info": "游戏邮件和物品说明的换行符。"
+    }
+  ]
+}

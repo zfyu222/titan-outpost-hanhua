@@ -1,0 +1,8 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "English",
+  "target_language": "简体中文",
+  "style": "泰坦前哨站的教程截图、手持终端、设备标牌、科普图注和物品贴纸。简体中文简明并适配原文字框。按钮和字幕尽量短，数字、单位、物品编号与字母代号照原样。已有简体中文照原样，繁体中文标牌允许转为简体。真实第三方署名、网址和厂商标志保持原品牌形式。游戏内虚构势力及地点沿用同项目已确认译名。 沿用正文的定译：Titan Outpost 泰坦前哨站、Titan 土卫六、Kronos 克洛诺斯、Kronos station 克洛诺斯空间站、Hesiod 赫西俄德号、Megiddo 梅吉多号、Herschel 赫歇尔、Ecofront 生态阵线、Van Hoorn 范霍恩、Van Hoorn Logistics 范霍恩物流、Karl Kendall 卡尔·肯德尔、Feia Lacus 费亚湖、Hydroponics 水培、Personal Interface 个人界面、Awareness 洞察。IASA 和 WCU 可在图标及空间不足时保留缩写，展开时沿用国际自治太空协会、世界货币单位。 SALSA、RandomEyes、Rokoko 是第三方品牌，保持英文。Iapetus 为土卫八。Sway 按场景区分谈判影响力/游说与动作摇摆。原文字框的物理换行数与代码标识需逐一保留。"
+}

@@ -1,0 +1,7 @@
+{
+  "store": "https://store.steampowered.com/app/944180/",
+  "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944180/library_hero.jpg",
+  "reference": "steam-library-hero.jpg",
+  "cover": "title.png",
+  "method": "在 Steam 官方横幅原画基础上用 ImageGen 制作简体中文标题和子非鱼汉化署名，已目视核对。"
+}
