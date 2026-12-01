@@ -77,7 +77,7 @@
 
 - 补丁下载及玩家安装说明见 [GitHub Releases](https://github.com/zfyu222/titan-outpost-hanhua/releases/)。首发载荷对应 Windows Steam Build 20290022，继续通过原版 `TitanOutpost.exe` 启动。
 - 首发补丁为 `泰坦前哨站_子非鱼汉化1.0.zip`，日期 2026-12-01。载荷包含 65 个 Unity 资源文件和 1 个托管程序集。ZIP 校验、安装、重复安装、卸载和损坏载荷拒绝已通过隔离回放。补丁覆盖 12,204 条常规文本及 29 张贴图，其他贴图见「已知问题」。
-- ZIP 的 SHA-256 为 `a4bff9576800fa1ec61c6987b05450fb9856ef7a1433face4873950031bfd0d3`。反馈使用 [GitHub Issues](https://github.com/zfyu222/titan-outpost-hanhua/issues)。
+- ZIP 的 SHA-256 为 `a4bff9576800fa1ec61c6987b05450fb9856ef7a1433face4873950031bfd0d3`。GitHub 附件显示中文名，浏览器保存名为 `Titan-Outpost-Zifeiyu-Hanhua-1.0.zip`。反馈使用 [GitHub Issues](https://github.com/zfyu222/titan-outpost-hanhua/issues)。
 - [发布封面](Dispatch/Artwork/title.png)根据 Steam 官方横幅制作，标题与署名已目视检查。素材来源和制作记录见 [来源记录](Dispatch/Artwork/source.json)。
 
 ## 开发与构建
