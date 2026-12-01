@@ -76,11 +76,13 @@
 ## 对外发布
 
 - 补丁下载及玩家安装说明见 [GitHub Releases](https://github.com/zfyu222/titan-outpost-hanhua/releases/)。首发载荷对应 Windows Steam Build 20290022，继续通过原版 `TitanOutpost.exe` 启动。
+- 首发补丁为 `泰坦前哨站_子非鱼汉化1.0.zip`，日期 2026-12-01。载荷包含 65 个 Unity 资源文件和 1 个托管程序集。ZIP 校验、安装、重复安装、卸载和损坏载荷拒绝已通过隔离回放。补丁覆盖 12,204 条常规文本及 29 张贴图，其他贴图见「已知问题」。
+- ZIP 的 SHA-256 为 `a4bff9576800fa1ec61c6987b05450fb9856ef7a1433face4873950031bfd0d3`。反馈使用 [GitHub Issues](https://github.com/zfyu222/titan-outpost-hanhua/issues)。
 - [发布封面](Dispatch/Artwork/title.png)根据 Steam 官方横幅制作，标题与署名已目视检查。素材来源和制作记录见 [来源记录](Dispatch/Artwork/source.json)。
 
 ## 开发与构建
 
 - 可编辑译文见[常规译文](titan-outpost_text_translated.csv)和[图片译文](titan-outpost_images_text_translated.csv)。资源定位见[常规映射](titan-outpost_text.mapping.json)、[图片映射](titan-outpost_images_text.mapping.json)及[图片静态复核](ImagePatch/static-qa.json)。
-- 克隆 [StaticHanHua](https://github.com/zfyu222/StaticHanHua)，将本工程放在其 `Projects/titan-outpost/` 下。为本工程建立 `Game/` 目录联接，指向本人拥有的未修改 Windows 版 Steam Build 20290022。构建依赖 Python 3.12、UnityPy 1.25.4、UnityPy 类型树生成依赖、fontTools、Pillow 和 Noto Sans SC。Mono.Cecil DLL 放在脚本中指定的 `Tools/BepInEx/BepInEx.Core/bin/Release/netstandard2.0/` 位置。
+- 克隆 [StaticHanHua](https://github.com/zfyu222/StaticHanHua)，将本工程放在其 `Projects/titan-outpost/` 下。为本工程建立 `Game/` 目录联接，指向本人拥有的未修改 Windows 版 Steam Build 20290022。构建依赖 Python 3.12、UnityPy 1.25.4、UnityPy 类型树生成依赖、fontTools、Pillow 和 Noto Sans SC。将 Mono.Cecil 0.11.4 的 DLL 放在脚本指定的 `Tools/BepInEx/BepInEx.Core/bin/Release/netstandard2.0/` 位置。
 - 在工程目录创建 `Work/`，运行 [extract_managed.ps1](extract_managed.ps1) 和 [extract_text.py](extract_text.py) 生成本地原文。确保原文 SHA-256 与常规映射中的 `source_sha256` 一致。随后按前文命令运行 [repack_text.py](repack_text.py) 和 [repack_managed.ps1](repack_managed.ps1)。构建脚本会按资源身份核对原文并回读验证载荷。工作目录需使用未修改的游戏资源。
-- 贴图可用 [survey_assets.py](survey_assets.py) 的 `images` 模式导出。图片处理使用 [prepare_texture_layout.py](prepare_texture_layout.py)、[选图规则](texture_selection.json) 和工作区 `Tools/image_text/`；完整重建还需要本地图片快照、清字与绘字配置，以及绑定成图的视觉复核。公开的静态复核记录可用于核对选图、区域和成图哈希。
+- 贴图可用 [survey_assets.py](survey_assets.py) 的 `images` 模式导出。图片处理使用 [prepare_texture_layout.py](prepare_texture_layout.py)、[选图规则](texture_selection.json) 和工作区 `Tools/image_text/`。完整重建还需要本地图片原文、图片快照、清字与绘字配置、正式图片译文验收报告和成图视觉复核。公开的静态复核记录可用于核对选图、区域和成图哈希。
