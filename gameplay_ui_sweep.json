@@ -1,0 +1,1001 @@
+{
+  "managed_text": {
+    "ShipmentManager::HandleShipment": {
+      "Freighter ": {
+        "target": "货船 ",
+        "offsets": [
+          "038a"
+        ]
+      },
+      " has arrived": " 已抵达。",
+      "Freighter ship is in orbit.": "货船已入轨。",
+      "Hesiod transfer ship is in orbit. Communications channel added.": "赫西俄德号转运船已入轨，通信频道已添加。"
+    },
+    "ShipmentManager::HandleShipLeave": {
+      "Freighter ": {
+        "target": "货船 ",
+        "offsets": [
+          "00a2",
+          "0115"
+        ]
+      },
+      " has left orbit.": [
+        " 已离开轨道。",
+        2
+      ],
+      "Hesiod has left orbit.": "赫西俄德号已离开轨道。"
+    },
+    "CraterEdgeBehaviour::LogisticsClicked": {
+      "Added ": [
+        "已将 ",
+        2
+      ],
+      "  Uranium to Outpost Inventory": [
+        " 单位铀存入前哨站物品栏。",
+        2
+      ]
+    },
+    "CutSceneScriptor::Start": {
+      " (Karen)": "（卡伦）"
+    },
+    "DialogueHelper::FixAtmosphericLeak": {
+      " polymers removed from Outpost stock.": " 单位聚合物已从前哨站库存扣除。"
+    },
+    "DiscoverLocation::OnTriggerEnter": {
+      "Discovered ": "已发现："
+    },
+    "ItemInfo::DisplayInfo": {
+      "Polygons: ": "多边形数："
+    },
+    "MenuView::ShowMenu": {
+      "< LEVEL ": "< 关卡 "
+    },
+    "TurnManager::UpdateTurnNumberText": {
+      "Turn ": "回合 "
+    },
+    "QuestThingsStrandedVehicle::TryOpenDoor": {
+      "[NiHao] ": [
+        "［你好］",
+        2
+      ]
+    },
+    "SkillTrigger::IPMSEmbezzleClicked": {
+      "Hacking ": "黑客技能："
+    },
+    "SkillTrigger::IPMSHackingClicked": {
+      "Hacking ": "黑客技能："
+    },
+    "SkillTrigger::IPMSHackingClicked2": {
+      "Hacking ": "黑客技能："
+    },
+    "SkillTrigger::FrozenLanderExplorationClicked": {
+      "Exploring ": "探索技能："
+    },
+    "SkillTrigger::FrozenLanderConstructionClicked": {
+      "Building lander with skill ": "修建着陆器，建造技能："
+    },
+    "SkillTrigger::ConstructionBotClicked": {
+      "Hacking Robot with skill ": "入侵机器人，黑客技能："
+    },
+    "ShowResources::Start": {
+      "Methane: ": "甲烷：",
+      "\nRequired: ": "\n需求：",
+      "\nPumps in Store: ": "\n库存水动力泵："
+    },
+    "ShowResources::Update": {
+      "Methane: ": "甲烷：",
+      "\nRequired: ": "\n需求：",
+      "\nPumps in Store: ": "\n库存水动力泵："
+    },
+    "ShowDueTime::Start": {
+      "\nShipment Due: ": "\n交付期限："
+    },
+    "ShowDueTime::Refresh": {
+      "\nShipment Due: ": "\n交付期限："
+    },
+    "HoverPanelInfoBox::updateInfo": {
+      "Hydropumps in store: ": "库存水动力泵：",
+      "\n Active pumps : ": "\n运行中的泵："
+    },
+    "HoverPanelInfoBox::getFields": {
+      "Methane: ": "甲烷：",
+      " tons\n": " 吨\n",
+      "Not pumping\n": "未抽采\n",
+      "Currently pumping ": "当前抽采速率：",
+      " kg per second\n": " 千克/秒\n",
+      "Distance to Outpost: Uncertain": "距前哨站距离：未知",
+      "Distance to Outpost: ": "距前哨站：",
+      " KM\n": " 千米\n"
+    },
+    "HoverPanelInfoBoxRover::getFields": {
+      "Methane: ": "甲烷：",
+      " tons\n": " 吨\n",
+      "Not pumping\n": "未抽采\n",
+      "Currently pumping ": "当前抽采速率：",
+      " kg per second\n": " 千克/秒\n",
+      "Distance to Outpost: Uncertain": "距前哨站距离：未知",
+      "Distance to Outpost: ": "距前哨站："
+    },
+    "SurveyCompleteDetector::ExlploreStatus": {
+      "Cursory Exploration: ": "粗略探索：",
+      "\nDeeper Epxloration: ": "\n深入探索：",
+      "\nThorough Exploration: ": "\n彻底探索：",
+      "No Exploration": "尚未探索"
+    },
+    "MoreInformationBox::updateInfo": {
+      "Deployed\nPumping ": "已部署\n抽采速率：",
+      "/s": " /秒"
+    },
+    "MoreInformationBoxRover::updateInfo": {
+      "Deployed\nPumping ": "已部署\n抽采速率：",
+      "/s": " /秒"
+    },
+    "MoreInformationBox::deployPump": {
+      "IASA HHP-01 deployed at ": "已部署 IASA HHP-01，地点：",
+      "No pumps available. Use the construction station to build one.": "没有可用的水动力泵。请使用建造站建造一台。"
+    },
+    "MoreInformationBoxRover::deployPump": {
+      "IASA HHP-01 deployed at ": "已部署 IASA HHP-01，地点："
+    },
+    "MoreInformationBox::cantDeployPump": {
+      "Can't deploy pump due to interference. Zone under Chinese control.": "该区域由中国方面控制，受到干扰，无法部署水动力泵。"
+    },
+    "DronesPanel::FixedUpdate": {
+      "Idle at ": "待命地点：",
+      "Heading from ": "航线：",
+      " to ": " → ",
+      " methane)": " 甲烷）",
+      "km": " 千米",
+      "KM/H": " 千米/小时"
+    },
+    "DronesPanel::ButtonClicked": {
+      "This drone is idle at ": "无人机待命地点：",
+      "Heading from\n": "航线\n",
+      " to ": " → ",
+      "\n Carrying ": "\n运载：",
+      " methane": " 甲烷",
+      " seconds since departure": " 秒前出发"
+    },
+    "DronesPanel::UpgradeDroneButtonClicked": {
+      "Upgrade Drone ": "升级无人机 "
+    },
+    "DronesPanel::WaypointButtonClicked": {
+      "Waypoint ": "航点 "
+    },
+    "DronesPanel::RemoveThisWayPoint": {
+      "Waypoint ": [
+        "航点 ",
+        6
+      ]
+    },
+    "DronesPanel::addWaypointButtonClicked": {
+      "Waypoint ": "航点 ",
+      "Too may waypoints": "航点太多",
+      "Your logistics skill isn't high enough to have more than ": "你的后勤技能最多支持 ",
+      " waypoints.": " 个航点。"
+    },
+    "BaseBuildingInterface::ButtonClicked": {
+      "Required Item: ": "所需物品：",
+      "Not enough polymers.\n": "聚合物不足。\n",
+      "Not enough minerals.\n": "矿物不足。\n",
+      "Lack required item.": "缺少所需物品。"
+    },
+    "BuilderGui::ButtonClicked": {
+      "Required Item: ": "所需物品：",
+      "Not enough polymers.\n": "聚合物不足。\n",
+      "Not enough minerals.\n": "矿物不足。\n",
+      "Lack required item.": "缺少所需物品。"
+    },
+    "BuilderGuiOutside::ButtonClicked": {
+      "Required Item: ": "所需物品：",
+      "Not enough polymers.\n": "聚合物不足。\n",
+      "Not enough minerals.\n": "矿物不足。\n",
+      "Lack required item.": "缺少所需物品。"
+    },
+    "BaseBuildingInterface::OnEnable": {
+      "Completed in\n": "预计完成时间\n"
+    },
+    "ResearchGUI::OnEnable": {
+      "Completed in\n": "预计完成时间\n"
+    },
+    "RoverEquipmentPanel::Start": {
+      "Self-Charge: ": "自充电：",
+      "% Power Feedback": "% 电力回补"
+    },
+    "AlertSuitPanel::ShowSuitAlertAndChangeScene": {
+      "Base activity time ": "基础耗时：",
+      "Physicality modifier ": [
+        "体质修正：",
+        2
+      ],
+      "Time to ": "预计耗时 · ",
+      "米": [
+        " 分钟",
+        3
+      ],
+      "备用项上的米）": " 分钟，使用备用电池）",
+      "体能修正值  1.0": "体质修正：1.0"
+    },
+    "AlertSuitPanel::ShowSuitAlert": {
+      "Warning, this action will take approximately ": "警告，此操作约需 ",
+      " minutes. Your suit will last for another (x) minutes and you have x spare battery in your inventory. Are you sure?": " 分钟。宇航服还可维持 (x) 分钟，物品栏内还有 x 块备用电池。确定继续吗？"
+    },
+    "HydroPonicsPanel::Start": {
+      "ammonia ": "氨：",
+      "nitrates ": "硝酸盐：",
+      " morale": " 士气"
+    },
+    "NegotiationPanel::ShowGoals": {
+      "Difficulty ": "难度 "
+    },
+    "NegotiationPanel::GoalClicked()": {
+      "Difficulty ": "难度 "
+    },
+    "NegotiationPanel::ExpandInsight": {
+      "Try to gain some insight into ": "试着摸清 ",
+      "'s situation.\n\nAwareness: ": " 的处境。\n\n感知："
+    },
+    "NegotiationPanel::ExpandBribe": {
+      "% Transaction Fee.": "% 交易手续费。",
+      "Sway +": "说服力 +"
+    },
+    "NegotiationPanel::ExpandCharm": {
+      "Charm ": "魅力 ",
+      " Relation Required)": " 好感度）",
+      " Sway": " 说服力",
+      "Unknown [Awareness <5]": "未知［感知不足 5］",
+      "Indifferent": "冷淡",
+      "Amicable": "和气",
+      "Friendly": "友好",
+      "Affectionate": "亲近",
+      "Wary": "戒备",
+      "Hostile": "敌对"
+    },
+    "NegotiationPanel::ShowDisposition": {
+      "Indifferent": "冷淡",
+      "Amicable": "和气",
+      "Friendly": "友好",
+      "Affectionate": "亲近",
+      "Wary": "戒备",
+      "Hostile": "敌对",
+      "Unknown": "未知"
+    },
+    "DispositionShower::OnConversationLine": {
+      "Indifferent": "冷淡",
+      "Amicable": "和气",
+      "Friendly": "友好",
+      "Affectionate": "亲近",
+      "Wary": "戒备",
+      "Hostile": "敌对"
+    },
+    "NegotiationPanel::ShowSkills": {
+      ": ?\n(need AWA 9)": "：？\n（需要感知 9）"
+    },
+    "OrbitalFreighterController::SetUpController": {
+      "[Logistics] Efficiency Bonus -": [
+        "［后勤］效率加成 -",
+        2
+      ],
+      "[Science] Gravity Assist -": [
+        "［科学］引力助推 -",
+        2
+      ],
+      "ETA ": [
+        "预计抵达：",
+        2
+      ],
+      "{0:D2}d:{1:D2}h:{2:D2}m": [
+        "{0:D2}天{1:D2}小时{2:D2}分钟",
+        6
+      ]
+    },
+    "OrbitalNavigator::ShowNextOrbit": {
+      "To ": [
+        "前往 ",
+        2
+      ]
+    },
+    "OrbitalNavigator::ShowPrevOrbit": {
+      "To ": [
+        "前往 ",
+        2
+      ]
+    },
+    "OrbitalFreighterController::Commandeer": {
+      "You use Horst's codes to commandeer Freighter ": "你使用霍斯特的代码接管了货船 "
+    },
+    "OrbitalFreighterController::MoveToEnceladus": {
+      "Wait until the Freighter arrives at Enceladus": "等待货船抵达土卫二",
+      "Freighter headed for Enceladus.": "货船已驶往土卫二。",
+      "Talk to Horst": "与霍斯特交谈",
+      "Relinquish Control": "交还控制权"
+    },
+    "OrbitalFreighterController::MoveToHelene": {
+      "Freighter headed for Helene.": "货船已驶往海伦。",
+      "Talk to Horst": "与霍斯特交谈"
+    },
+    "DialogueHelper::SendSatellite": {
+      "New SAR Satellite in orbit.": "新的合成孔径雷达卫星已入轨。"
+    },
+    "DialogueHelper::ShowDisposition": {
+      "Disposition: ": "态度："
+    },
+    "InventoryPanel::Start": {
+      "Charge ": "电量 "
+    },
+    "InventoryPanel::updateInventory": {
+      "Charge ": "电量 "
+    },
+    "StockPanel::UpdateForTutorial1": {
+      "Charge ": "电量 "
+    },
+    "StockPanel::updateInventory": {
+      "Charge ": "电量 "
+    },
+    "TradePanel::Update": {
+      "Total Weight:\n": "总重量：\n",
+      "Total Cost:\n": "总费用：\n"
+    },
+    "ShowGameTimeSleep::Start": {
+      "Earth Time\n": "地球时间\n"
+    },
+    "ShowGameTimeSleep::MoveToNewTime": {
+      "Earth Time\n": "地球时间\n"
+    },
+    "SleepPanel::Start": {
+      "Fatigue Level ": "疲劳等级 "
+    },
+    "SleepPanel::Sleep": {
+      "Slept for ": "睡了 ",
+      " hours": " 小时",
+      "You are caffeinated and cannot sleep.": "咖啡因仍在起效，你睡不着。"
+    },
+    "StatusPanel::ExplainPower": {
+      "Plutonium  sponatenously radiates 0.568 watts of heat per gram. Some of this heat is currently used to heat the base with ": "每克钚衰变会释放 0.568 瓦热功率。目前用于前哨站供暖的热功率为 ",
+      " watts of thermal energy. A thermocouple is used to generate electrical energy, currently converting heat to electricity with ": " 瓦。热电偶用于将热能转换为电能，当前转换效率为 ",
+      " efficiency.": "。"
+    },
+    "StatusPanel::ShowComputerCost": {
+      "Computer Rooms draw ": "计算机房耗电："
+    },
+    "StatusPanel::ShowHydroponicsCost": {
+      "Hydroponics Bays draw ": "水培舱耗电："
+    },
+    "StatusPanel::ShowPolymerCost": {
+      "Polymer Crackers draw ": "聚合物裂解装置耗电："
+    },
+    "StatusPanel::ShowDormitoriesCost": {
+      "Dormitories draw ": "宿舍耗电："
+    },
+    "StatusPanel::ShowLivingRoomCost": {
+      "Living Area draws ": "生活区耗电："
+    },
+    "SaveGameLoader::ButtonClickedRemove": {
+      "Delete Save Game": "删除存档",
+      "Do you really want to delete the saved game '": "确定要删除存档「",
+      "'?": "」吗？"
+    },
+    "SaveGameSaver::ButtonClickedRemove": {
+      "Delete Save Game": "删除存档",
+      "Do you really want to delete the saved game '": "确定要删除存档「",
+      "'?": "」吗？"
+    },
+    "SaveGameLoader::ButtonClickedRealRemove": {
+      "Save Deleted": "存档已删除",
+      "Save Game  '": "已删除存档「",
+      "'has been deleted.": "」。"
+    },
+    "SaveGameSaver::ButtonClickedRealRemove": {
+      "Save Deleted": "存档已删除",
+      "Save Game  '": "已删除存档「",
+      "'has been deleted.": "」。"
+    },
+    "SaveGameLoader::ButtonClickedRemoveCharacter": {
+      "Delete Character": "删除角色",
+      "Do you really want to delete the character '": "确定要删除角色「",
+      "'? This will remove all related savegames.": "」吗？该角色的所有存档都会一并删除。"
+    },
+    "SaveGameLoader::ButtonClickedRealRemoveCharacter": {
+      "Character Deleted": "角色已删除",
+      "Character '": "已删除角色「",
+      "'has been deleted.": "」。"
+    },
+    "SaveGameSaver::QuickSave": {
+      "Quicksaved": "已快速保存"
+    },
+    "SaveGameSaver::ButtonClickedSaveSoft": {
+      "Saved game: ": "已保存："
+    },
+    "SaveGameSaver::NewSaveGame": {
+      "Saved game: ": "已保存："
+    },
+    "SaveGameSaver::NewSaveGameSoft": {
+      "Saved game: ": "已保存："
+    },
+    "BaseBuilder::finished": {
+      "Excavation Complete. Found ": "挖掘完成。发现 ",
+      " minerals during excavation.": " 单位矿物。",
+      "Excavation Complete. ": "挖掘完成。",
+      "Construction complete. Outpost elevator online. The basement is now accessible.": "建造完成。前哨站电梯已启用，现可进入地下室。",
+      "Construction complete. Hydroponics Bay online. Module requires power, make sure it's powered. Food Production Updated": "建造完成。水培舱已上线，食物产量已更新。请确保舱体有电。",
+      "Construction complete. Polymer Cracker online. Module requires power, make sure it's powered. Polymer Production Updated.": "建造完成。聚合物裂解装置已上线，聚合物产量已更新。请确保装置有电。",
+      "Construction complete. Living Quarters accessible. Morale increased during Leisure.": "建造完成。现可使用生活区，休闲时可提升士气。",
+      "Construction complete. Computer node added. Module requires power, make sure it's powered.": "建造完成。新增计算机节点，请确保节点有电。",
+      "Special event occured. Timelapse halted.": "发生特殊事件，时间快进已暂停。",
+      "Construction complete. Dormitory accessible. Morale increased during rest.": "建造完成。现可使用宿舍，休息时可提升士气。",
+      "Construction complete. Dormitory houses three more people.": "建造完成。宿舍可额外容纳三人。",
+      "Construction complete. Magnus Expander operational.": "建造完成。马格努斯扩展器已投入运行。",
+      "Construction complete. 10 Spare Parts added to Inventory.": "建造完成。已将 10 个备件加入物品栏。",
+      "Construction complete. Girders added to Inventory.": "建造完成。已将大梁加入物品栏。"
+    },
+    "ConstructionArea::ActivateBuild": {
+      "Lost ": "损失了 ",
+      "Drone ": "无人机 ",
+      "  repaired and added to Outpost fleet.": " 已修复并加入前哨站无人机队。"
+    },
+    "Scheduler::DroneCrashed": {
+      "Drone ": "无人机 ",
+      " has crashed due to lack of maintenance. Navigation malfunction. World map updated.": " 因维护不足、导航失灵而坠毁。世界地图已更新。"
+    },
+    "AlertSystem::ShowDroneAlerts": {
+      "Drone ": "无人机 ",
+      " has been fully repaired.": " 已完全修复。"
+    },
+    "InventoryManagerBase::HandleChargedItem": {
+      " Charged. Added to Outpost Inventory.": " 已充满电并存入前哨站。"
+    },
+    "AirDropInteract::ItemClicked": {
+      " added to inventory.": " 已加入物品栏。",
+      "Cannot add Item.": "无法添加物品。"
+    },
+    "AirDropInteract::OKClicked": {
+      " added to Outpost inventory.": " 已存入前哨站物品栏。",
+      "Delivery added to Outpost stock.": "货物已存入前哨站库存。"
+    },
+    "OutsideBuilder::finished": {
+      " added to Outpost inventory.": " 已存入前哨站物品栏。",
+      "Construction complete. Hydrokinetic Pump added to Outpost Stock.": "建造完成。水动力泵已存入前哨站库存。",
+      "Construction complete. New Methane Tank available at Outpost. Platform is now full.": "建造完成。新甲烷罐已运到前哨站，平台已满。",
+      "Construction complete. New Methane Tank available at Outpost.": "建造完成。前哨站有新的甲烷罐可用。",
+      "Construction complete. New HAD Drone available at Outpost. Maximum number of Drones reached.": "建造完成。前哨站有新的 HAD 无人机可用，无人机数量已达上限。",
+      "Construction complete. New HAD Drone available at Outpost.": "建造完成。前哨站有新的 HAD 无人机可用。",
+      "Construction complete. Atmospheric Condensation Haber Generator Installed.": "建造完成。大气冷凝哈伯发生器已安装。",
+      "Construction complete. External Hydroponics Dome Ready.": "建造完成。室外水培穹顶已就绪。",
+      "Construction complete. Plastic Garden Ready.": "建造完成。塑料园已就绪。",
+      "Construction complete. Chinese Thruster Ready. Quest Log Updated.": "建造完成。中方推进器已就绪，任务日志已更新。",
+      "Construction complete. Rover Air Foils installed": "建造完成。漫游车翼面已安装。",
+      "Construction complete. Rover Motors MkII installed. New Construction option available.": "建造完成。二型漫游车电机已安装，解锁新的建造选项。",
+      "Construction complete. Rover Motors MkII installed.": "建造完成。二型漫游车电机已安装。",
+      "Construction complete. Rover Hongqo Drive Installed.": "建造完成。Hongqo 漫游车驱动器已安装。",
+      "Construction complete. Ice XI Catalyzer Ready. New Research options available.": "建造完成。XI 型冰催化装置已就绪，解锁新的研究选项。",
+      "Construction complete. High Flux Minireactor ready. You can now process Uranium.": "建造完成。高通量微型反应堆已就绪，现可处理铀。",
+      "Construction complete. Platform Overspill ready. Maximum methane storage capacity expanded.": "建造完成。平台溢流系统已就绪，甲烷储量上限已提高。",
+      "Construction complete. Shipment Collector Online. Shipments will now be automatically added to Outpost Stock.": "建造完成。货物收集器已上线，到货会自动计入前哨站库存。",
+      "Shipment added to Outpost inventory.": "货物已存入前哨站物品栏。"
+    },
+    "HungerScript::CheckPlus": {
+      "You haven't eaten in 8 hours. You're getting hungry.": "你已经 8 小时没吃东西，开始觉得饿了。",
+      "You haven't eaten all day. You're hungry and feel a little weak": "你一整天没吃东西，又饿又有点虚弱。",
+      "You haven't eaten in four days. You're starving.\nPeople with your physical constitution typically last for ": "你已经四天没吃东西了，正处于严重饥饿状态。\n按你的体质，只要睡眠充足，通常能撑 ",
+      " days before the body shuts down, provided they sleep well.": " 天，之后身体机能就会停止。"
+    },
+    "TitanNavigator::RealTanslate": {
+      "[Prospector] You encounter a deposit with ": "［勘探者］你发现一处矿床，获得 ",
+      " useful minerals.": " 单位可用矿物。"
+    },
+    "SurveyMessage::Refresh": {
+      " succesfully surveyed.": [
+        " 勘测完成。",
+        2
+      ],
+      "Exploration mission area surveyed.": "已完成探索任务区域的勘测。",
+      "New Beacon Added.": "已添加新信标。"
+    },
+    "UseItemPanel::ShowUseCase": {
+      "Use ": "使用 "
+    },
+    "UseItemReaction::ImmediateReaction": {
+      "Use ": [
+        "使用 ",
+        2
+      ],
+      " on ": "，目标：",
+      "You have no engineering experience and the manual is daunting. Replacing the thermocouple will take ": "你没有工程经验，手册也很难懂。更换热电偶需要 ",
+      " minutes. [Construction ": [
+        " 分钟。［建造 ",
+        5
+      ],
+      "You're known to dabble in building things. Replacing the thermocouple will take ": "你略懂建造。更换热电偶需要 ",
+      "Fortunately you are a bit of a handyman. Replacing the thermocouple will take ": "好在你很擅长动手。更换热电偶需要 ",
+      "With your considerable engineering experience, this should be easy. Replacing the thermocouple will take ": "凭你的工程经验，这很容易。更换热电偶需要 ",
+      "Some people would find this hard to do. Maybe you did too, once. Replacing the thermocouple will take ": "这活儿对很多人来说不容易，你以前或许也这么觉得。更换热电偶需要 ",
+      "You are an engineering genius.  Replacing the thermocouple will take ": "你是个工程天才。更换热电偶只需 ",
+      " minutes. With your eyes closed. [Construction ": " 分钟，闭着眼都能完成。［建造 "
+    },
+    "UseItemReaction::YesClicked(System.Single)": {
+      " upgraded. Conversion efficiency now at 15%.": " 已升级。转换效率现为 15%。"
+    },
+    "InventoryPanel::EquipItem": {
+      "You consumed ": [
+        "你吃下了 ",
+        7
+      ],
+      " unprepared field rations against better judgement. Hunger level is now ": [
+        " 份未加工的野战口粮，不太明智。当前饥饿等级：",
+        6
+      ],
+      " unprepared field rations againt better judgement. Hunger level is now ": " 份未加工的野战口粮，不太明智。当前饥饿等级：",
+      "A battery is already equiped. Remove it first.": [
+        "已装有电池。请先取下。",
+        2
+      ],
+      "Your suit  battery is already full.": "宇航服电池已充满。",
+      "You are already caffeinated.": "咖啡因仍在起效。",
+      "You are already drunk, but that doesn't stop you.": [
+        "你已经喝醉了，不过这并未阻止你。",
+        2
+      ]
+    },
+    "InventoryPanel::ProcessItem": {
+      "Processed the rations. ": "已处理口粮，",
+      " rations of food added to Outpost stock": " 份食物已入库。",
+      "Processed the uranium. ": "已处理铀，",
+      " grams of plutonium created and added to genrator.": " 克钚已制成并加入发电机。",
+      "Processed the materials. Current project growth rate temporarily increased by ": "已处理材料，当前项目的进度增速暂时提高了 ",
+      "Cannot process Ice XI.": "无法处理XI 型冰。",
+      "Cannot process a charged battery. Empty it first.": [
+        "无法处理有电的电池。请先放电。",
+        2
+      ],
+      "You can only process items at the Outpost.": "只能在前哨站处理物品。",
+      "You have no way of processing uranium at the moment.": "目前没有办法处理铀。",
+      "You have no way of processing the strange materials at the moment.": "目前没有办法处理这些奇异材料。",
+      "Processed minerals and added to outpost stock.": "已处理矿物并存入前哨站。"
+    },
+    "InventoryPanel::HowManyClicked": {
+      "Processed the rations. ": [
+        "已处理口粮，",
+        2
+      ],
+      " rations of food added to Outpost stock": [
+        " 份食物已入库。",
+        2
+      ],
+      "Processed the uranium. ": "已处理铀，",
+      "Processed the materials. Current project growth rate temporarily increased by ": "已处理材料，当前项目的进度增速暂时提高了 ",
+      "Processed ": [
+        "已处理 ",
+        5
+      ],
+      " minerals and added to outpost stock.": " 单位矿物并存入前哨站。",
+      " grams of plutonium and added to generator.": " 克钚并加入发电机。",
+      "Processed  ": "已处理 ",
+      " standard units of chainable polymers.": [
+        " 标准单位的可链化聚合物。",
+        2
+      ],
+      " grams of plutonium created and added to generator.": " 克钚已制成并加入发电机。",
+      " Spare Parts. ": " 个备件。",
+      " polymers added to outpost stock.": " 单位聚合物已入库。",
+      "  scrap electronics. Added ": " 份废旧电子元件。已将 ",
+      " minerals to outpost stock.": " 单位矿物存入前哨站。",
+      "Cannot process Ice XI.": "无法处理XI 型冰。",
+      "You have no way of processing uranium at the moment.": "目前没有办法处理铀。",
+      "You have no way of processing the strange materials at the moment.": "目前没有办法处理这些奇异材料。",
+      "Processed minerals and added to outpost stock.": "已处理矿物并存入前哨站。"
+    },
+    "StockPanel::ProcessItem": {
+      "Processed the rations. ": "已处理口粮，",
+      " rations of food added to Outpost stock": " 份食物已入库。",
+      "Processed the uranium. ": "已处理铀，",
+      " grams of plutonium created and added to genrator.": " 克钚已制成并加入发电机。",
+      "Processed the materials. Current project growth rate temporarily increased by ": "已处理材料，当前项目的进度增速暂时提高了 ",
+      "Cannot process Ice XI.": "无法处理XI 型冰。",
+      "Cannot process a charged battery. Empty it first.": [
+        "无法处理有电的电池。请先放电。",
+        2
+      ],
+      "You can only process items at the Outpost.": "只能在前哨站处理物品。",
+      "You have no way of processing uranium at the moment.": "目前没有办法处理铀。",
+      "You have no way of processing the strange materials at the moment.": "目前没有办法处理这些奇异材料。",
+      "Processed minerals and added to outpost stock.": "已处理矿物并存入前哨站。"
+    },
+    "StockPanel::HowManyClicked": {
+      "Processed the rations. ": [
+        "已处理口粮，",
+        2
+      ],
+      " rations of food added to Outpost stock": [
+        " 份食物已入库。",
+        2
+      ],
+      "Processed the uranium. ": "已处理铀，",
+      " grams of plutonium created and added to genrator.": " 克钚已制成并加入发电机。",
+      "Processed the materials. Current project growth rate temporarily increased by ": "已处理材料，当前项目的进度增速暂时提高了 ",
+      "Processed ": [
+        "已处理 ",
+        5
+      ],
+      " minerals and added to outpost stock.": " 单位矿物并存入前哨站。",
+      " grams of plutonium and added to generator.": " 克钚并加入发电机。",
+      "Processed  ": "已处理 ",
+      " standard units of chainable polymers.": [
+        " 标准单位的可链化聚合物。",
+        2
+      ],
+      " Spare Parts. ": " 个备件。",
+      " polymers added to outpost stock.": " 单位聚合物已入库。",
+      "  scrap electronics. Added ": " 份废旧电子元件。已将 ",
+      " minerals to outpost stock.": " 单位矿物存入前哨站。",
+      "Cannot process Ice XI.": "无法处理XI 型冰。",
+      "You have no way of processing uranium at the moment.": "目前没有办法处理铀。",
+      "You have no way of processing the strange materials at the moment.": "目前没有办法处理这些奇异材料。",
+      "Processed minerals and added to outpost stock.": "已处理矿物并存入前哨站。"
+    },
+    "CommsJammerBehaviour::TransponderClicked": {
+      "The screen says: 'Transponder code accepted. Full access granted. Welcome, ": "屏幕显示：‘应答器代码已接受。已授予完整权限。欢迎，",
+      "The screen says: 'Transponder code accepted. Maintenance access granted. Welcome, ": "屏幕显示：‘应答器代码已接受。已授予维护权限。欢迎，"
+    },
+    "CommsJammerBehaviour::TransponderClickedSecond": {
+      "The screen says: 'Transponder code accepted. Full access granted. Welcome, ": "屏幕显示：‘应答器代码已接受。已授予完整权限。欢迎，"
+    },
+    "GoingUpNanjiBehaviourScirpt::TransponderClicked": {
+      "The screen says: 'Transponder code accepted. Full access granted. Welcome, ": "屏幕显示：‘应答器代码已接受。已授予完整权限。欢迎，",
+      "The screen says: 'Transponder code accepted. Maintenance access granted. Welcome, ": "屏幕显示：‘应答器代码已接受。已授予维护权限。欢迎，"
+    },
+    "GoingUpNanjiBehaviourScirpt::TransponderClickedSecond": {
+      "The screen says: 'Transponder code accepted. Full access granted. Welcome, ": "屏幕显示：‘应答器代码已接受。已授予完整权限。欢迎，"
+    },
+    "HotKeyManager::Update": {
+      "Can't go to menu while leveling up.": "升级期间无法打开菜单。",
+      "Can't go to menu during dialogue.": "对话期间无法打开菜单。",
+      "Can't go to menu during trading.": "交易期间无法打开菜单。"
+    },
+    "InputSettingsInteface::SetEscape": {
+      "Cancel/Close/Menu": "取消／关闭／菜单"
+    },
+    "InputSettingsInteface::SetHelp": {
+      "Help": "帮助"
+    },
+    "InputSettingsInteface::SetQuickSave": {
+      "Quick Save": "快速保存"
+    },
+    "InputSettingsInteface::SetQuickLoad": {
+      "Quick Load": "快速读取"
+    },
+    "InputSettingsInteface::SetToolbar": {
+      "Expand/Close Toolbar": "展开／收起工具栏"
+    },
+    "InputSettingsInteface::SetCamMode": {
+      "Camera Mode": "视角模式"
+    },
+    "InputSettingsInteface::SetRun": {
+      "Run Toggle": "切换奔跑"
+    },
+    "InputSettingsInteface::SetInventory": {
+      "Inventory": "物品栏"
+    },
+    "InputSettingsInteface::SetLog": {
+      "Misson Log": "任务日志"
+    },
+    "InputSettingsInteface::SetSheet": {
+      "Character Sheet": "角色面板"
+    },
+    "InputSettingsInteface::SetRoster": {
+      "Roster Screen": "人员名单"
+    },
+    "InputSettingsInteface::SetOrbit": {
+      "Orbit Screen": "轨道界面"
+    },
+    "InputSettingsInteface::SetTimelapse": {
+      "Timelapse Panel": "时间面板"
+    },
+    "InputSettingsInteface::SetRemoveAlert": {
+      "Hide Alert": "隐藏提示"
+    },
+    "InputSettingsInteface::SetHighlight": {
+      "Highlight Interactables": "高亮可交互物体"
+    },
+    "TradePanel::StartTrade": {
+      "Orbital Drop Landing Site Full. Ordering another shipment will make LTAM1 clear the debris field.\nYou will lose any shipments you haven't picked up yet.\n": "轨道空投降落点已满。如果再订一批货，LTAM1 将清理残骸区。\n尚未领取的空投货物会丢失。\n"
+    },
+    "TradePanel::Buy": {
+      "Orbital Drop will be added to outpost stock by the Shipment Collector.": "货物收集器会将轨道空投存入前哨站库存。",
+      "Orbital Drop Landing Site Full. Debris cleared by LTAM1. 5 Polymers gained from processing.": "轨道空投降落点已满。LTAM1 已清理残骸，回收了 5 单位聚合物。",
+      "You can pick up your orbital shipment at the landing spot near the Space Elevator.": "可在太空电梯附近的降落点领取空投货物。",
+      "Yat-sen discreetly handles the purchase. Items have been added to your inventory.": "逸仙悄悄完成了交易。物品已加入你的物品栏。",
+      "You haven't selected anything": "你还没有选择任何物品。"
+    },
+    "CharacterManager::GetCaffeinated()": {
+      "You are now caffeinated.": "咖啡因开始起效了。"
+    },
+    "CharacterManager::GetCaffeinated(System.Single)": {
+      "You are now caffeinated.": "咖啡因开始起效了。"
+    },
+    "CharacterManager::CaffeineComeDown": {
+      "You are no longer caffeinated.": "咖啡因已经失效。"
+    },
+    "CharacterManager::GetDrunk": {
+      "You are drunk.": "你喝醉了。"
+    },
+    "CharacterManager::GetSober": {
+      "You sobered up.": "你酒醒了。"
+    },
+    "AlertSystem::UnreadMessages": {
+      "You have unread messages. Check the comms panel at your earliest convenience.": "你有未读消息，有空请查看通信面板。"
+    },
+    "CommsCanvas::OnEnable": {
+      "You haven't picked up all your shipments yet. Go find them at the Outpost landing site.": "你还有货物没领取。请去前哨站降落点查看。"
+    },
+    "CommsCanvas::SelectOne": {
+      "Deepak has landed and is now at the Outpost.": "迪帕克已着陆并抵达前哨站。"
+    },
+    "ScheduleEvent::ExecuteEvent": {
+      "Deepak has landed and is now at the Outpost.": "迪帕克已着陆并抵达前哨站。",
+      "Jade has landed and is now at the Outpost.": "杰德已着陆并抵达前哨站。"
+    },
+    "CommsCanvas::SelectTwo": {
+      "Jade has landed and is now at the Outpost.": "杰德已着陆并抵达前哨站。"
+    },
+    "ExperienceScript::AddExperience": {
+      "XP gained.": "获得经验。"
+    },
+    "ExperienceScript::LevelUp": {
+      "You've gained enough experience to increase your abilities.": "经验已足够，可以提升能力。"
+    },
+    "ExperienceScript::AllPerks": {
+      "No perks available.": "暂无可用专长。"
+    },
+    "StockPanel::ChargeItemClicked": {
+      "Charging Station Full.": "充电站已满。"
+    },
+    "AlertSuitPanel::EquipBattery": {
+      "A battery is already equiped. Remove it first.": "已装有电池。请先取下。"
+    },
+    "BaseManager::UpdateBase": {
+      "Oxygen levels are critical. Carbon dioxide inhalation makes you feel drowsy. You have about an hour of breathable air left.": "氧气已降至危险水平。吸入的二氧化碳让你昏昏欲睡。可呼吸的空气大约还够用一小时。",
+      "Temperature has dropped below 0. Systems are starting to freeze.": "温度已降至 0 度以下。各系统开始冻结。",
+      "Not enough nutrients, fertilization halted.": "养分不足，施肥已暂停。",
+      "Crops have regained vitality. Food production normal.": "作物已恢复生机，食物产量正常。",
+      "Food has begun to wither. Food production halved. Power Hydroponics to save your crops.": "作物开始枯萎，食物产量减半。给水培舱供电以挽救作物。",
+      "Crops have died out. Food production halted. Power Hydroponics and reseed your crops to resume food production.": "作物已枯死，食物生产停止。给水培舱供电并重新播种，以恢复生产。",
+      "The Fungal Threshold has been reached. Talk to Val.": "真菌生长已达到阈值。去找瓦尔谈谈。"
+    },
+    "TankScript::updateTank": {
+      "Your methane storage capacity has exceeded the maximum amount. Build an overspill system using LTAM2.": "甲烷存储量已超出上限。请用 LTAM2 建造溢流系统。"
+    },
+    "Researcher::finished": {
+      "Atmospheric Condensation research complete. New construction option available for Outside LTAM.": "大气冷凝研究完成。室外 LTAM 解锁新的建造选项。",
+      "Photonic Insulation research complete.": "光子隔热研究完成。",
+      "Lichen Modification research complete.": "地衣改造研究完成。",
+      "Skutterudite Thermoelectrics research complete.Item required. Check mission log.": "方钴矿热电研究完成。需要指定物品，请查看任务日志。",
+      "Superlattice Thermoelectrics research complete. Generator efficiency increased by 7%.": "超晶格热电研究完成。发电机效率提高 7%。",
+      "Quantom Dot research complete. Generator efficiency increased by 10%.": "量子点研究完成。发电机效率提高 10%。",
+      "Rover Self-Charge Research complete. Rover now benefits from thermoelectric research.": "漫游车自充电研究完成。漫游车现在可利用热电技术。",
+      "Rechargable Battery research complete.": "充电电池研究完成。",
+      "Cryomycotica research complete.": "耐寒真菌研究完成。",
+      "Volcanic Tap research complete.": "火山热能开发研究完成。",
+      "Biopolymers research complete.": "生物聚合物研究完成。",
+      "Thermal Residue Detection complete.": "热残留探测研究完成。",
+      "ICE XI Research complete. New construction options.": "XI 型冰研究完成。解锁新的建造选项。",
+      "ICE XI Nucleation Research complete. Power Output increased.": "XI 型冰成核研究完成。输出功率提高。",
+      "Titan Flight Researched. Drones can now be upgraded.": [
+        "土卫六飞行研究完成。现可升级无人机。",
+        2
+      ],
+      "Titan Flight Researched. Drones can now be upgraded on the logistical map. New Construction options available.s": "土卫六飞行研究完成。现可在后勤地图升级无人机，并解锁新的建造选项。",
+      "Uranium Conversion Researched. New construction options.": "铀转换研究完成。解锁新的建造选项。",
+      "Strange Materials Researched.": "奇异材料研究完成。",
+      "Protein Replication Researched.": "蛋白质复制研究完成。",
+      "Titan Anatomy Researched. New Construction Options": "土卫六解剖研究完成。解锁新的建造选项。"
+    }
+  },
+  "orbit_prefix": {
+    "source": "Freighter ",
+    "target": "货船 "
+  },
+  "orbit_names": {
+    "SAR Satellite": "合成孔径雷达卫星",
+    "Hesiod": "赫西俄德号",
+    "Hesiod2": "赫西俄德号",
+    "Megiddo": "梅吉多号",
+    "Shani": "沙尼号",
+    "Titan": "土卫六",
+    "Enceladus": "土卫二",
+    "Helene": "海伦",
+    "Hijacked Freighter": "被劫持的货船",
+    "Freighter": "货船"
+  },
+  "display_lookups": {
+    "DronesPanel::FixedUpdate": [
+      {
+        "offset": "0160",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentLocation"
+      },
+      {
+        "offset": "03d7",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentLocation"
+      },
+      {
+        "offset": "03bc",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentDestination"
+      },
+      {
+        "offset": "03e7",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentDestination"
+      }
+    ],
+    "DronesPanel::ButtonClicked": [
+      {
+        "offset": "018d",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentLocation"
+      },
+      {
+        "offset": "02e4",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentLocation"
+      },
+      {
+        "offset": "02f4",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String DroneScript::currentDestination"
+      }
+    ],
+    "MoreInformationBox::deployPump": [
+      {
+        "offset": "006b",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String MoreInformationBox::thisLocationName"
+      }
+    ],
+    "MoreInformationBoxRover::deployPump": [
+      {
+        "offset": "007c",
+        "lookup": "Location",
+        "opcode": "ldfld",
+        "operand": "System.String MoreInformationBoxRover::thisLocationName"
+      }
+    ],
+    "BuilderGui::ButtonClicked": [
+      {
+        "offset": "02c6",
+        "lookup": "Item",
+        "opcode": "callvirt",
+        "operand": "System.String UnityEngine.Object::get_name()"
+      }
+    ],
+    "BuilderGuiOutside::ButtonClicked": [
+      {
+        "offset": "02e1",
+        "lookup": "Item",
+        "opcode": "callvirt",
+        "operand": "System.String UnityEngine.Object::get_name()"
+      }
+    ],
+    "BaseBuildingInterface::ButtonClicked": [
+      {
+        "offset": "0310",
+        "lookup": "Item",
+        "opcode": "callvirt",
+        "operand": "System.String UnityEngine.Object::get_name()"
+      }
+    ],
+    "UseItemReaction::ImmediateReaction": [
+      {
+        "offset": "0080",
+        "lookup": "Item",
+        "opcode": "callvirt",
+        "operand": "System.String UnityEngine.Object::get_name()"
+      },
+      {
+        "offset": "00b0",
+        "lookup": "Item",
+        "opcode": "callvirt",
+        "operand": "System.String UnityEngine.Object::get_name()"
+      }
+    ],
+    "UseItemPanel::ShowUseCase": [
+      {
+        "offset": "003c",
+        "lookup": "Item",
+        "opcode": "callvirt",
+        "operand": "System.String UnityEngine.Object::get_name()"
+      }
+    ],
+    "OrbitalNavigator::ShowNextOrbit": [
+      {
+        "offset": "0036",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      },
+      {
+        "offset": "0063",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      }
+    ],
+    "OrbitalNavigator::ShowPrevOrbit": [
+      {
+        "offset": "0035",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      },
+      {
+        "offset": "0062",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      }
+    ],
+    "OrbitalNavigator::NextOrbit": [
+      {
+        "offset": "0080",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      },
+      {
+        "offset": "0158",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      }
+    ],
+    "OrbitalNavigator::PreviousOrbit": [
+      {
+        "offset": "007f",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      },
+      {
+        "offset": "0157",
+        "lookup": "Orbit",
+        "opcode": "callvirt",
+        "operand": "!0 System.Collections.Generic.List`1<System.String>::get_Item(System.Int32)"
+      }
+    ],
+    "CutSceneScriptor::Start": [
+      {
+        "offset": "0422",
+        "lookup": "Orbit",
+        "opcode": "ldfld",
+        "operand": "System.String ShipmentManager::craftName"
+      },
+      {
+        "offset": "0540",
+        "lookup": "Orbit",
+        "opcode": "ldfld",
+        "operand": "System.String ShipmentManager::craftName"
+      },
+      {
+        "offset": "05f0",
+        "lookup": "Orbit",
+        "opcode": "ldfld",
+        "operand": "System.String ShipmentManager::craftName"
+      },
+      {
+        "offset": "064d",
+        "lookup": "Orbit",
+        "opcode": "ldfld",
+        "operand": "System.String ShipmentManager::craftName"
+      }
+    ]
+  }
+}

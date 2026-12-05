@@ -45,8 +45,8 @@ def install(stage):
     data = stage / 'TitanOutpost_Data'
     unity = json.loads((stage / 'unity-text-report.json').read_bytes())['assets']
     managed = json.loads((stage / 'managed-text-report.json').read_text(encoding='utf-8-sig'))['fingerprints']
-    if not unity or not managed or set(managed) - {'Assembly-CSharp.dll', 'Assembly-UnityScript.dll'}:
-        raise ValueError('Stage is missing the verified Unity or managed payload')
+    if not (unity or managed) or set(managed) - {'Assembly-CSharp.dll', 'Assembly-UnityScript.dll'}:
+        raise ValueError('Stage is missing a verified payload or contains an unexpected assembly')
     paths = {data / name: checks for name, checks in unity.items()}
     paths.update({data / 'Managed' / name: checks for name, checks in managed.items()})
     if set(paths) != {p for p in data.rglob('*') if p.is_file()}:

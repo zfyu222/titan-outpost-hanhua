@@ -1,0 +1,425 @@
+{
+  "archive": "泰坦前哨站_子非鱼汉化1.1.zip",
+  "created": "2026-12-05",
+  "files": [
+    {
+      "path": "TitanOutpost_Data/level0",
+      "archive_path": "汉化文件/TitanOutpost_Data/level0",
+      "sha256": "5a3c7d3baa828d38cfdc29f0fba8a93810753030e7781d77cf18dfada8e532e8",
+      "size": 15520
+    },
+    {
+      "path": "TitanOutpost_Data/level1",
+      "archive_path": "汉化文件/TitanOutpost_Data/level1",
+      "sha256": "fe3f861c517110f4e4ea7c76a21eb1b00bf2e10af2b40157e6573a11c3d785f1",
+      "size": 4473800
+    },
+    {
+      "path": "TitanOutpost_Data/level10",
+      "archive_path": "汉化文件/TitanOutpost_Data/level10",
+      "sha256": "f8ed571109fd5ef23b2e8c805562ef77b23fbc0409f123b2b116f29d378a0d06",
+      "size": 1469992
+    },
+    {
+      "path": "TitanOutpost_Data/level11",
+      "archive_path": "汉化文件/TitanOutpost_Data/level11",
+      "sha256": "1892e0e2b7c2ba457b809d2bc13572fb420886830d36f4d21c2620de2609c30e",
+      "size": 6941440
+    },
+    {
+      "path": "TitanOutpost_Data/level12",
+      "archive_path": "汉化文件/TitanOutpost_Data/level12",
+      "sha256": "a367e91126437a688bb3cad9c181952ae6e22b43556d24616d802eb6b3bdd890",
+      "size": 5532168
+    },
+    {
+      "path": "TitanOutpost_Data/level15",
+      "archive_path": "汉化文件/TitanOutpost_Data/level15",
+      "sha256": "f73339f61700ffe9a9e91e6d659f775534ca0228bb305abf1cce417f1112c118",
+      "size": 24946232
+    },
+    {
+      "path": "TitanOutpost_Data/level16",
+      "archive_path": "汉化文件/TitanOutpost_Data/level16",
+      "sha256": "6326270f12a4148906c612838076aba0c25dddbe25d16ad349efdc8c7bc10bc9",
+      "size": 2679560
+    },
+    {
+      "path": "TitanOutpost_Data/level17",
+      "archive_path": "汉化文件/TitanOutpost_Data/level17",
+      "sha256": "278e0597bd474f9673271e6ad66f5fd990395bbfbcfb2db06f00d692cb62cbad",
+      "size": 464048
+    },
+    {
+      "path": "TitanOutpost_Data/level18",
+      "archive_path": "汉化文件/TitanOutpost_Data/level18",
+      "sha256": "bb0d6282af3af33c21562c9471b28f2ca8a3ea7ac1e7c950d83cfd58201419bf",
+      "size": 52384
+    },
+    {
+      "path": "TitanOutpost_Data/level19",
+      "archive_path": "汉化文件/TitanOutpost_Data/level19",
+      "sha256": "b9eee2373f012b0abcef58a329212f34c662cfa2250be4d350ad5b94bea2606b",
+      "size": 5401176
+    },
+    {
+      "path": "TitanOutpost_Data/level2",
+      "archive_path": "汉化文件/TitanOutpost_Data/level2",
+      "sha256": "978ee6a159fb76fddc02f44c66d02fc6e156c5d77bb8bf331ef978bf5840ac00",
+      "size": 5711440
+    },
+    {
+      "path": "TitanOutpost_Data/level20",
+      "archive_path": "汉化文件/TitanOutpost_Data/level20",
+      "sha256": "b97ff94ccd2de9927bed234161bb47a26e8b1895832a1e7692e3c4271f608891",
+      "size": 4764888
+    },
+    {
+      "path": "TitanOutpost_Data/level21",
+      "archive_path": "汉化文件/TitanOutpost_Data/level21",
+      "sha256": "719e0a769fa8ed5b365639d28ae6a09004ab54d142219d6e82556f2f2945d4ad",
+      "size": 5645640
+    },
+    {
+      "path": "TitanOutpost_Data/level22",
+      "archive_path": "汉化文件/TitanOutpost_Data/level22",
+      "sha256": "334fe6dd5040eb15e97eab50fb782affd4aeaa1d5e3991dd33887b597daea858",
+      "size": 4604112
+    },
+    {
+      "path": "TitanOutpost_Data/level23",
+      "archive_path": "汉化文件/TitanOutpost_Data/level23",
+      "sha256": "3fa3f01310cd9b3b58db05d3ee3fdeffdbd9b2336fdabd5e886d7890291cd7e8",
+      "size": 4587280
+    },
+    {
+      "path": "TitanOutpost_Data/level24",
+      "archive_path": "汉化文件/TitanOutpost_Data/level24",
+      "sha256": "f1df61ab7265573a59a4d0670dfb73696ac9f1b1bf790cbe3d4a5f3f28c3abbe",
+      "size": 4684832
+    },
+    {
+      "path": "TitanOutpost_Data/level25",
+      "archive_path": "汉化文件/TitanOutpost_Data/level25",
+      "sha256": "0d068c16e1258f8aa631dfb1931d3d9305cc20154a81b37a31c7505781a66f40",
+      "size": 6489160
+    },
+    {
+      "path": "TitanOutpost_Data/level26",
+      "archive_path": "汉化文件/TitanOutpost_Data/level26",
+      "sha256": "54cb08dd6776c6d8f40a847a9d5e2b7de16fed6d9830637929a245c541cc1703",
+      "size": 4954440
+    },
+    {
+      "path": "TitanOutpost_Data/level27",
+      "archive_path": "汉化文件/TitanOutpost_Data/level27",
+      "sha256": "03bc74a48949b4776e38c1cd55208f49e24f1138278b97623d93a43fbee4678d",
+      "size": 7105064
+    },
+    {
+      "path": "TitanOutpost_Data/level28",
+      "archive_path": "汉化文件/TitanOutpost_Data/level28",
+      "sha256": "064e5b8404c8d7e46cc47478c583532dd96f226eed130095548ccf6aca04cfcc",
+      "size": 4662224
+    },
+    {
+      "path": "TitanOutpost_Data/level29",
+      "archive_path": "汉化文件/TitanOutpost_Data/level29",
+      "sha256": "bc5cb4673853a5608fa9464cad85467aca2be42192cbb808ff442b4f587d0395",
+      "size": 7680792
+    },
+    {
+      "path": "TitanOutpost_Data/level3",
+      "archive_path": "汉化文件/TitanOutpost_Data/level3",
+      "sha256": "f1d377557ff0e8157547bb45d58c824d9ee0094271775bb661d6e9d40a5d50f7",
+      "size": 6393032
+    },
+    {
+      "path": "TitanOutpost_Data/level30",
+      "archive_path": "汉化文件/TitanOutpost_Data/level30",
+      "sha256": "31b25c0e9fcaea40bb6832274d3c590a6d51d2ca17b0a7622925012d6c4de060",
+      "size": 52160
+    },
+    {
+      "path": "TitanOutpost_Data/level31",
+      "archive_path": "汉化文件/TitanOutpost_Data/level31",
+      "sha256": "5e3733fa8d92350d6d27191ad52bebfd1bc28b4026ac18afd37a75cf6ea58b8b",
+      "size": 7025904
+    },
+    {
+      "path": "TitanOutpost_Data/level32",
+      "archive_path": "汉化文件/TitanOutpost_Data/level32",
+      "sha256": "4ebe4161255b46d1f19e781f6486c48c360241ad2bca4cbf333f3c35dade036f",
+      "size": 17088960
+    },
+    {
+      "path": "TitanOutpost_Data/level33",
+      "archive_path": "汉化文件/TitanOutpost_Data/level33",
+      "sha256": "21a2ffa1e4f7e503fda6863fa72f018fb871cfbb84fac5341413e0c5d8c0fe1d",
+      "size": 3163768
+    },
+    {
+      "path": "TitanOutpost_Data/level34",
+      "archive_path": "汉化文件/TitanOutpost_Data/level34",
+      "sha256": "217bf245742be48018925593101c3bf98c14a7a843ca486074e94eab019cdeaa",
+      "size": 7001168
+    },
+    {
+      "path": "TitanOutpost_Data/level35",
+      "archive_path": "汉化文件/TitanOutpost_Data/level35",
+      "sha256": "4fdea02fa36e3898f16f44b1f64d77de5c742cef1da85c3f9b61a30ba9173a16",
+      "size": 2376816
+    },
+    {
+      "path": "TitanOutpost_Data/level36",
+      "archive_path": "汉化文件/TitanOutpost_Data/level36",
+      "sha256": "352b22f46e0da371ddb0c590f7114956b540913822f0e6b5838c01aa5c9eccaa",
+      "size": 4927024
+    },
+    {
+      "path": "TitanOutpost_Data/level37",
+      "archive_path": "汉化文件/TitanOutpost_Data/level37",
+      "sha256": "1b00d0d01eb2cf389686bef15504e2daa85c42e33590f4d5080561112c004b02",
+      "size": 53328
+    },
+    {
+      "path": "TitanOutpost_Data/level38",
+      "archive_path": "汉化文件/TitanOutpost_Data/level38",
+      "sha256": "551da97274ffce00c533b329579b9965725f48a2045833b6dcfda38dedd268b5",
+      "size": 4532464
+    },
+    {
+      "path": "TitanOutpost_Data/level39",
+      "archive_path": "汉化文件/TitanOutpost_Data/level39",
+      "sha256": "ec588286f7f4abf64915ba64ae5ef542f0ad6297e732705224362fcd9c3f641b",
+      "size": 4432296
+    },
+    {
+      "path": "TitanOutpost_Data/level4",
+      "archive_path": "汉化文件/TitanOutpost_Data/level4",
+      "sha256": "b3c31121e0c17a638f349b3f79c8e773970fa22fe17ccd3a8ac72cfc33005607",
+      "size": 2084048
+    },
+    {
+      "path": "TitanOutpost_Data/level41",
+      "archive_path": "汉化文件/TitanOutpost_Data/level41",
+      "sha256": "632caa05ab3e0fd2fc35fc80276450c227f4b7c87637c4e49b4ace02d4cd59d6",
+      "size": 4608776
+    },
+    {
+      "path": "TitanOutpost_Data/level42",
+      "archive_path": "汉化文件/TitanOutpost_Data/level42",
+      "sha256": "116a97d591b1204e8a01893892c5092b5cc9c96a5604185b2c4bc374562316cd",
+      "size": 4441392
+    },
+    {
+      "path": "TitanOutpost_Data/level43",
+      "archive_path": "汉化文件/TitanOutpost_Data/level43",
+      "sha256": "738278f363dd54a0f037522c9eb22e00a19787561bb614282eff30b63a44dd69",
+      "size": 4459904
+    },
+    {
+      "path": "TitanOutpost_Data/level44",
+      "archive_path": "汉化文件/TitanOutpost_Data/level44",
+      "sha256": "bfef6c72bc8e43f8471a1aa7ea56ec35ef597ede65867e4245041aa395907cd8",
+      "size": 4436856
+    },
+    {
+      "path": "TitanOutpost_Data/level45",
+      "archive_path": "汉化文件/TitanOutpost_Data/level45",
+      "sha256": "9b382ba2bf49bd698d5118082221332975002ec90efa7d31a68f9968ef52cdbe",
+      "size": 4448800
+    },
+    {
+      "path": "TitanOutpost_Data/level46",
+      "archive_path": "汉化文件/TitanOutpost_Data/level46",
+      "sha256": "cdd87e128ba737bd5749e7b1e662e9e6fb67ba27c0564371b40f5179815ee167",
+      "size": 5095872
+    },
+    {
+      "path": "TitanOutpost_Data/level47",
+      "archive_path": "汉化文件/TitanOutpost_Data/level47",
+      "sha256": "c52c10c2066c4a7fc5d33a3bcb0209fddf79f36bfbc5d271eba0860f803c9931",
+      "size": 4758416
+    },
+    {
+      "path": "TitanOutpost_Data/level48",
+      "archive_path": "汉化文件/TitanOutpost_Data/level48",
+      "sha256": "a1e1873d38197c5cf274865e9b006afc4d5bb97a3719c40537b4ba498b09ff91",
+      "size": 52544
+    },
+    {
+      "path": "TitanOutpost_Data/level49",
+      "archive_path": "汉化文件/TitanOutpost_Data/level49",
+      "sha256": "539a3a932226055391a893cd63942d3840bf67e291be1ee73df91a4e2e53f519",
+      "size": 2659720
+    },
+    {
+      "path": "TitanOutpost_Data/level5",
+      "archive_path": "汉化文件/TitanOutpost_Data/level5",
+      "sha256": "c1fc98c57ee1261a56a85dbea4f480bdf6d69a9fd852be8703858eee460fa38d",
+      "size": 895240
+    },
+    {
+      "path": "TitanOutpost_Data/level50",
+      "archive_path": "汉化文件/TitanOutpost_Data/level50",
+      "sha256": "45bfbc5517954c23fd212db9f0b3e52917a110aea7b9b832a7057b7fb5599829",
+      "size": 52528
+    },
+    {
+      "path": "TitanOutpost_Data/level51",
+      "archive_path": "汉化文件/TitanOutpost_Data/level51",
+      "sha256": "cd3b0e66dfefee00e7546718d7b59b6ec8c7740582322bc7572f7fc3348ae8df",
+      "size": 55856
+    },
+    {
+      "path": "TitanOutpost_Data/level52",
+      "archive_path": "汉化文件/TitanOutpost_Data/level52",
+      "sha256": "e2a57afa4e9acc8b2c0f528fdf09f1843e24c3a994837c9c56f25c94c1ba785b",
+      "size": 52512
+    },
+    {
+      "path": "TitanOutpost_Data/level53",
+      "archive_path": "汉化文件/TitanOutpost_Data/level53",
+      "sha256": "45e21357b2dab52957a2eae40e7b6f54330767175551b982b22506417685cefd",
+      "size": 52112
+    },
+    {
+      "path": "TitanOutpost_Data/level54",
+      "archive_path": "汉化文件/TitanOutpost_Data/level54",
+      "sha256": "c1577372925f6ae8acf3116fcb153e4b076323b47d8bb311954bba41d6aaf411",
+      "size": 51712
+    },
+    {
+      "path": "TitanOutpost_Data/level55",
+      "archive_path": "汉化文件/TitanOutpost_Data/level55",
+      "sha256": "9cfa2e99893a5c4946d41be52b0746de0a77350a6a8a5519644c16126d51bae0",
+      "size": 1788296
+    },
+    {
+      "path": "TitanOutpost_Data/level56",
+      "archive_path": "汉化文件/TitanOutpost_Data/level56",
+      "sha256": "b4be115a012b60b5e851d31ac7c38b7d628c602011e755a7ddd72d14829dd1f3",
+      "size": 4813800
+    },
+    {
+      "path": "TitanOutpost_Data/level57",
+      "archive_path": "汉化文件/TitanOutpost_Data/level57",
+      "sha256": "7c530ec7f6ecdf95d5243669dad20c057de3b7d34ff9a3184692ecb03dfdeaa8",
+      "size": 52496
+    },
+    {
+      "path": "TitanOutpost_Data/level58",
+      "archive_path": "汉化文件/TitanOutpost_Data/level58",
+      "sha256": "5aa5420dcc842d9bfb03d6c081fe6213ef6c58616ad420205fdac51d6b9e28ae",
+      "size": 53968
+    },
+    {
+      "path": "TitanOutpost_Data/level6",
+      "archive_path": "汉化文件/TitanOutpost_Data/level6",
+      "sha256": "91e98a6c40f98782c120e42c3be3f7fba97014033e0d503c9699ce5baa7b88b0",
+      "size": 3389720
+    },
+    {
+      "path": "TitanOutpost_Data/level60",
+      "archive_path": "汉化文件/TitanOutpost_Data/level60",
+      "sha256": "8c45b01270f724fbc5266482ab48c411243c6463a5ef261bd8a96007c94d5433",
+      "size": 52424
+    },
+    {
+      "path": "TitanOutpost_Data/level8",
+      "archive_path": "汉化文件/TitanOutpost_Data/level8",
+      "sha256": "d70bbdb8c75a1766cd17123b6ac2b1f777c02db54d64984d976d5bbb702f797c",
+      "size": 53192
+    },
+    {
+      "path": "TitanOutpost_Data/level9",
+      "archive_path": "汉化文件/TitanOutpost_Data/level9",
+      "sha256": "49dfae105eaaaecc25069bfb33d239ff1c2381bcec8cf1f5f50cc5e76a0a4f5c",
+      "size": 2242584
+    },
+    {
+      "path": "TitanOutpost_Data/Managed/Assembly-CSharp.dll",
+      "archive_path": "汉化文件/TitanOutpost_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "d2b3064d9809c11b2a619f9593cdc5abe7145982e1513922fb28901645fa182d",
+      "size": 3412480
+    },
+    {
+      "path": "TitanOutpost_Data/resources.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/resources.assets",
+      "sha256": "e102ac9a30d793447de3366daa0fc33c9aaa34faa245565038583a97cd821724",
+      "size": 463909176
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets0.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets0.assets",
+      "sha256": "133ace071ef5471985f8279047f2e9a5a3fba13cd39d4ad6312d23d9af4ee352",
+      "size": 2239216
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets1.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets1.assets",
+      "sha256": "ba4a58e63e7bd540b6c26866b218a0b821246910c62eab82128d84f5b36299e1",
+      "size": 15546384
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets10.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets10.assets",
+      "sha256": "d658f2fa65998172440769da6c145458ceecf45f2bac4044cdebb73adccd13c0",
+      "size": 9965312
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets16.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets16.assets",
+      "sha256": "547298224826a7d59bee979b1465f610db5a860b831fd43661f4161202eeb097",
+      "size": 62892024
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets2.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets2.assets",
+      "sha256": "68fafca044e101ca44e11d15e23ec66cbefcb081665998e7bb3a9bdf7a4f0484",
+      "size": 16418888
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets3.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets3.assets",
+      "sha256": "ae1e132ae5722d80d219d81915ae10e14ecbd39313f8487ae146d55beff291ef",
+      "size": 53028784
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets49.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets49.assets",
+      "sha256": "705abd381861cdcef4a73666f727f1458992f55185fb6699705a55a3ea14c228",
+      "size": 5847104
+    },
+    {
+      "path": "TitanOutpost_Data/sharedassets6.assets",
+      "archive_path": "汉化文件/TitanOutpost_Data/sharedassets6.assets",
+      "sha256": "86ecf1a23e46a762b1f1949628c1d3b219de1e12b4afee0db1283034c8ebc49e",
+      "size": 173331984
+    }
+  ],
+  "auxiliary": [
+    {
+      "path": "安装汉化.cmd",
+      "sha256": "594d9c4585312b8f0e2ce06e64ea7d0e5df90e0a8cebf8f5392e6509c1f07d3c",
+      "size": 261
+    },
+    {
+      "path": "卸载汉化.cmd",
+      "sha256": "74399b0073039f50cdcaae119d46ab9dc7d2f31ad5cb5772c984999db591e4d9",
+      "size": 263
+    },
+    {
+      "path": "汉化工具/patch.ps1",
+      "sha256": "3e4dbd2a95dc2ecc922c405c8d423a1f27bd2734cb49f4c849bb3df8bcd5641b",
+      "size": 10584
+    },
+    {
+      "path": "汉化工具/config.json",
+      "sha256": "cd1d86ed197538bd47fc4da83245d471c80c3e0a1bcf34a5c65c7403f60f2025",
+      "size": 9792
+    }
+  ],
+  "install_mode": "script"
+}

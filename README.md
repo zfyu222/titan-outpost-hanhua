@@ -59,6 +59,27 @@
 - `install_local.py --stage Work/local-test-build` 已同步到本机 Steam Build 20290022。66 个安装文件和各自原件备份的 SHA-256 均通过核对。载荷、原件备份和清单位于 `Work/local-test-build/`，安装记录为 `local-install.json`。只同步资源与程序集，存档和设置保留在原位置。
 - 从 Steam 原有入口启动即可测试。实机检查待用户执行，建议依次查看主菜单、新游戏开场对白、任务与地图、教程说明和终端面板的字体及排版。
 
+### 2026-12-05 本机反馈修正
+
+- 根据实机截图，调整 `level1` 和 `level6` 中 18 个特质说明框，关闭自动缩字并统一为 20 个 Unity 字号单位，扩展文字区。用内嵌 Jupiter 字体逐条测量，最长说明在预留余量的宽度内为两行。
+- `feedback_ui.json` 记录捏脸的动态分类、滑块及颜色标签和 2 条场景门禁提示。Cecil 只在 15 个文字显示调用处接入 63 项标签。Unity 提示修改绑定 `ShowLine` 回调和原文。Jupiter 已补足这批中文需要的字形。
+- 运行 `python repack_feedback.py --out Work/feedback-2026-12-05` 构建在 v1.0 上的本机增量，再运行 `install_local.py --stage Work/feedback-2026-12-05`。已验证 6 个更新文件、对应 v1.0 备份及其余 60 个安装文件哈希，静态读回通过。本次实机复测待进行。
+
+### 2026-12-05 游戏内动态文字补译
+
+- 补译底栏 14 个快捷键提示、任务日志空列表与 10 条抵达或疲劳记录、前哨站库存与产量、甲烷储存、时间面板的工作选项和预计事件。将任务日志的「启用」页签改为「进行中」。旧档记录在呈现时按原文补译，保留时间戳与颜色。
+- `runtime_feedback.json` 记录场景绑定及受影响的托管方法。运行 `python repack_runtime_feedback.py --baseline Work/feedback-2026-12-05/local-install.json --out Work/runtime-feedback-2026-12-05` 构建增量，再运行 `python install_local.py --stage Work/runtime-feedback-2026-12-05` 同步。已安装到本机，读回验证 87 处托管字符串、4 个旧档日志显示路径和 24 个 Unity 对象，实机画面待复测。
+
+### 2026-12-05 游戏界面漏翻排查
+
+- 从已安装的程序集筛查 480 个含英文候选项的界面、提示和日志方法，沿显示链补译轨道、无人机、地图、建造、研究、资源、谈判、交易、存档等界面。保留卫星、货船、地点和物品的内部键，只在已核对的显示位置转换名称。货船编号与玩家选择的存档名继续由游戏提供。
+- `gameplay_ui_sweep.json` 记录文字和显示位置。执行 `python repack_runtime_feedback.py --spec gameplay_ui_sweep.json --baseline Work/feedback-2026-12-05/local-install.json --baseline Work/runtime-feedback-2026-12-05/local-install.json --out Work/gameplay-ui-sweep-final` 构建，再运行 `python install_local.py --stage Work/gameplay-ui-sweep-final`。本机回填已读回 144 个方法内的 456 处文字、29 个名称显示位置及两份资源内的 6 个字体。独立调用验证卫星名、带编号的货船、未知轨道名及上一轮旧档日志显示。游戏画面的排版和触发状态仍待复测。
+
+### 2026-12-05 研究说明字号
+
+- 研究面板共用的正文固定为 26 个 Unity 字号单位并关闭自动缩小。正文框保留原顶部位置，下边缘移到统计项上方。以游戏内嵌 Jupiter 字体测量 24 个研究条目的未完成和已完成说明，并计入「研究完成」尾注。48 种状态均通过离线排版估算，游戏画面待复测。
+- 运行 `python repack_research_font.py --out Work/research-font-2026-12-05` 构建，再运行 `python install_local.py --stage Work/research-font-2026-12-05` 同步。已安装并读回校验 `level1` 内的正文样式与矩形。
+
 ## 图片文字合入
 
 - `prepare_texture_layout.py` 按 `texture_selection.json` 和已校验译文准备区域。由 `staged_patch.py` 分别生成清字底图和中文成图，两轮实际视觉复核，使用 `collect_verified_patch.py` 收集通过项。字体为 Noto Sans SC。图像绑定、出图哈希、复核理由与源文疑点见 `ImagePatch/static-qa.json`。
@@ -75,6 +96,7 @@
 
 ## 对外发布
 
+- [v1.1](https://github.com/zfyu222/titan-outpost-hanhua/releases/tag/v1.1) 的补丁包为 `泰坦前哨站_子非鱼汉化1.1.zip`，支持 Windows Steam Build 20290022。放大特质和研究说明，补译角色外观、任务日志、时间面板、轨道、无人机、建造与交易等界面的文字。完整安装载荷、校验表与玩家说明见 [v1.1 发布资料](Dispatch/v1.1/)。
 - 补丁下载及玩家安装说明见 [GitHub Releases](https://github.com/zfyu222/titan-outpost-hanhua/releases/)。首发载荷对应 Windows Steam Build 20290022，继续通过原版 `TitanOutpost.exe` 启动。
 - 首发补丁为 `泰坦前哨站_子非鱼汉化1.0.zip`，日期 2026-12-01。载荷包含 65 个 Unity 资源文件和 1 个托管程序集。ZIP 校验、安装、重复安装、卸载和损坏载荷拒绝已通过隔离回放。补丁覆盖 12,204 条常规文本及 29 张贴图，其他贴图见「已知问题」。
 - ZIP 的 SHA-256 为 `a4bff9576800fa1ec61c6987b05450fb9856ef7a1433face4873950031bfd0d3`。GitHub 附件显示中文名，浏览器保存名为 `Titan-Outpost-Zifeiyu-Hanhua-1.0.zip`。反馈使用 [GitHub Issues](https://github.com/zfyu222/titan-outpost-hanhua/issues)。
@@ -86,3 +108,4 @@
 - 克隆 [StaticHanHua](https://github.com/zfyu222/StaticHanHua)，将本工程放在其 `Projects/titan-outpost/` 下。为本工程建立 `Game/` 目录联接，指向本人拥有的未修改 Windows 版 Steam Build 20290022。构建依赖 Python 3.12、UnityPy 1.25.4、UnityPy 类型树生成依赖、fontTools、Pillow 和 Noto Sans SC。将 Mono.Cecil 0.11.4 的 DLL 放在脚本指定的 `Tools/BepInEx/BepInEx.Core/bin/Release/netstandard2.0/` 位置。
 - 在工程目录创建 `Work/`，运行 [extract_managed.ps1](extract_managed.ps1) 和 [extract_text.py](extract_text.py) 生成本地原文。确保原文 SHA-256 与常规映射中的 `source_sha256` 一致。随后按前文命令运行 [repack_text.py](repack_text.py) 和 [repack_managed.ps1](repack_managed.ps1)。构建脚本会按资源身份核对原文并回读验证载荷。工作目录需使用未修改的游戏资源。
 - 贴图可用 [survey_assets.py](survey_assets.py) 的 `images` 模式导出。图片处理使用 [prepare_texture_layout.py](prepare_texture_layout.py)、[选图规则](texture_selection.json) 和工作区 `Tools/image_text/`。完整重建还需要本地图片原文、图片快照、清字与绘字配置、正式图片译文验收报告和成图视觉复核。公开的静态复核记录可用于核对选图、区域和成图哈希。
+- v1.1 从 `Dispatch/PATCH_MANIFEST.json` 对应的 v1.0 载荷依次应用[角色特质和门禁修复](repack_feedback.py)、[动态界面修复](repack_runtime_feedback.py)及[研究字号修复](repack_research_font.py)。命令见「回填」。[第一轮文字配置](runtime_feedback.json)与[界面排查配置](gameplay_ui_sweep.json)分别记录动态文字绑定。各阶段的本机安装回执由 [install_local.py](install_local.py) 生成，后续阶段用回执验证上一轮安装文件。

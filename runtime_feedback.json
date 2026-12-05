@@ -1,0 +1,233 @@
+{
+  "scene_text": {
+    "level1": {
+      "m_Text": {
+        "25737": [
+          "启用",
+          "进行中"
+        ],
+        "26444": [
+          "启用",
+          "进行中"
+        ],
+        "29622": [
+          "启用",
+          "进行中"
+        ]
+      },
+      "functionName": {
+        "21108": [
+          "Inventory",
+          "物品栏"
+        ],
+        "22874": [
+          "Character Sheet",
+          "角色面板"
+        ],
+        "23470": [
+          "Default Run",
+          "默认奔跑"
+        ],
+        "23777": [
+          "Expand Toolbar",
+          "展开工具栏"
+        ],
+        "24770": [
+          "Static Camera",
+          "固定视角"
+        ],
+        "25826": [
+          "Timelapse Panel",
+          "时间面板"
+        ],
+        "26411": [
+          "Default Walk",
+          "默认步行"
+        ],
+        "26858": [
+          "Contact IPMS",
+          "联系 IPMS"
+        ],
+        "27289": [
+          "Mission Log",
+          "任务日志"
+        ],
+        "27741": [
+          "Free Camera",
+          "自由视角"
+        ],
+        "28386": [
+          "Roster",
+          "人员名单"
+        ],
+        "28546": [
+          "Orbital Info",
+          "轨道信息"
+        ],
+        "29700": [
+          "Hide Toolbar",
+          "收起工具栏"
+        ],
+        "29717": [
+          "Menu",
+          "菜单"
+        ]
+      }
+    },
+    "sharedassets1.assets": {
+      "m_Text": {
+        "4271": [
+          "启用",
+          "进行中"
+        ]
+      }
+    }
+  },
+  "managed_text": {
+    "TimePanel::OnEnable": {
+      "Work ": "工作 ",
+      "Wait ": "等待 ",
+      "  hours": [
+        " 小时",
+        2
+      ],
+      "Sleep deficit: ": "睡眠不足：",
+      "Fatigue level ": "疲劳等级 "
+    },
+    "TimePanel::Update": {
+      "Sleep deficit: ": "睡眠不足：",
+      "Fatigue level ": "疲劳等级 "
+    },
+    "TimePanel::HoursValueChanged": {
+      "Work ": "工作 ",
+      "Wait ": "等待 ",
+      "  hours": [
+        " 小时",
+        2
+      ]
+    },
+    "TimePanel::PopulateWorkDrop": {
+      "Construction": [
+        "建造",
+        2
+      ],
+      "Research": [
+        "研究",
+        2
+      ],
+      "Logistics": "后勤",
+      "Leisure": "休闲",
+      "Maintenance": "维护"
+    },
+    "TimePanel::CalculateRover": {
+      "Wait until rover recharged: ": "等待漫游车充满电：",
+      "Work until rover recharged: ": "工作至漫游车充满电：",
+      "Wait until rover self-charges: ": "等待漫游车自行充满电：",
+      "{0:D2}d:{1:D2}h:{2:D2}m": "{0:D2}天{1:D2}小时{2:D2}分钟"
+    },
+    "TimePanel::CalculateSuit": {
+      "Wait until suit recharged: ": [
+        "等待宇航服充满电：",
+        2
+      ],
+      "Work until suit recharged: ": "工作至宇航服充满电："
+    },
+    "StockPanel::OnEnable": {
+      "Plutonium: ": "钚：",
+      "Minerals: ": "矿物：",
+      "Polymers: ": "聚合物：",
+      "Food: ": "食物：",
+      "Oxygen: ": "氧气：",
+      "Temperature: ": "温度：",
+      "Food will last ": "食物还可维持 ",
+      "Pumps: ": "泵：",
+      "Fungal Growth: ": "真菌生长：",
+      "m2 (": " 平方米（",
+      "%)": "%）",
+      "Nitrogen to Mars: ": "运往火星的氮：",
+      "Charge ": "电量 "
+    },
+    "StockPanel::Update": {
+      "Plutonium: ": "钚：",
+      "Minerals: ": "矿物：",
+      "Polymers: ": "聚合物：",
+      "Food: ": "食物：",
+      "Oxygen: ": "氧气：",
+      "Temperature: ": "温度："
+    },
+    "StockPanel::ShowProduction": {
+      "Polymers: ": "聚合物：",
+      "Ammonia: ": "氨：",
+      "Methane: ": "甲烷：",
+      "Exaflops: ": "算力（EFLOPS）："
+    },
+    "StockPanel::CalculateTotalMethaneProduction": {
+      " tons from ": " 吨，来自 ",
+      " pumps.": " 台泵。"
+    },
+    "ShowMethaneResources::OnEnable": {
+      "Methane: ": [
+        "甲烷：",
+        2
+      ],
+      "\nRequired: ": "\n需求："
+    },
+    "Scheduler::GetTimelineWorking": {
+      "Hijacked freighter arrives at Enceladus.": "被劫持的货船抵达土卫二。",
+      "Hijacked freighter arrives at Helene.": "被劫持的货船抵达土卫十二。",
+      "Herschel Nexus arrives.": "赫歇尔枢纽抵达。",
+      "Next Shipment": "下一批货物发运",
+      " construction completed.": "完工。",
+      " construction to be completed.": [
+        "预计完工。",
+        2
+      ],
+      " research to be completed.": "预计完成研究。"
+    },
+    "Scheduler::GetTimeline": {
+      "Hijacked freighter arrives at Enceladus.": "被劫持的货船抵达土卫二。",
+      "Hijacked freighter arrives at Helene.": "被劫持的货船抵达土卫十二。",
+      "Herschel Nexus arrives.": "赫歇尔枢纽抵达。",
+      "Next Shipment": "下一批货物发运",
+      " construction completed.": [
+        "完工。",
+        3
+      ],
+      " research completed.": "研究完成。"
+    },
+    "PixelCrushers.DialogueSystem.QuestLogWindow::GetNoQuestsMessage": {
+      "No Active Quests": "暂无进行中的任务",
+      "No Completed Quests": "暂无已完成的任务"
+    },
+    "InputSettingsInteface::SetIPMS": {
+      "Contact IPMS": "联系 IPMS"
+    }
+  },
+  "logs": {
+    "FirstTime::Start": {
+      "Arrived at TItan Outpost.": "抵达泰坦前哨站。"
+    },
+    "SleepScript::RemoveSecondsAwake": {
+      "You feel well rested. Fatigue level 0.": [
+        "你休息得很好。疲劳等级 0。",
+        3
+      ],
+      "You feel a bit less fatigued, but your caffeine addiciton kicks in. Fatigue level 1.": [
+        "你的疲劳有所缓解，但咖啡因依赖又发作了。疲劳等级 1。",
+        2
+      ],
+      "You feel less weak, your faculties are almost restored. Fatigue level 1.": [
+        "你没那么虚弱了，状态几乎恢复了。疲劳等级 1。",
+        2
+      ],
+      "After some sleep, you almost feel alive again. Almost. Fatigue level 2.": "睡过一会儿，你总算感觉自己快活过来了。还差一点。疲劳等级 2。"
+    },
+    "SleepScript::AddSecondsAwake": {
+      "You are tired. You feel weak and less aware. Fatigue level 1.": "你累了，身体乏力，反应也变迟钝了。疲劳等级 1。",
+      "You haven't slept for two days. You feel very weak and ornery and you have trouble concentrating. Fatigue level 2.": "你已经两天没睡了，浑身乏力，容易烦躁，也很难集中注意力。疲劳等级 2。",
+      "You haven't slept for in three days. You are about ready to drop. Fatigue level 3.": "你已经三天没睡了，随时可能倒下。疲劳等级 3。",
+      "Deprived of sleep for so long, you doze off for fifteen minutes.": "太久没睡，你打了十五分钟的盹。",
+      "You're so depressed, you decide to lie in bed for a few hours and stare at the ceiling.": "你情绪低落，决定躺在床上盯着天花板发几个小时的呆。"
+    }
+  }
+}

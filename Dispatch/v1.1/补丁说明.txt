@@ -1,0 +1,39 @@
+﻿[子非鱼Ai汉化]《泰坦前哨站》/《Titan Outpost》
+================================
+
+Steam商店: https://store.steampowered.com/app/944180/
+
+下载与反馈
+下载地址:https://github.com/zfyu222/titan-outpost-hanhua/releases/
+或者网盘链接: titan-outpost https://pan.baidu.com/s/5ZwejkIvvufrkKcm31Jxdcg
+请订阅github地址或者网盘地址，以便在补丁更新时获得通知
+有问题请反馈至【GitHub Issues】《泰坦前哨站》汉化反馈
+https://github.com/zfyu222/titan-outpost-hanhua/issues
+
+游戏介绍
+2077 年，地球面临能源危机，你受命前往富含碳氢化合物的土卫六。在这款硬科幻角色扮演游戏中，你将建设前哨站、管理队员与资源、培养角色能力，并通过探索、交易和对话揭开这颗卫星的秘密。
+
+安装汉化
+解压到 TitanOutpost.exe 所在目录，双击「安装汉化.cmd」，再从 Steam 启动游戏。
+
+补丁升级
+覆盖解压新版补丁后，双击「安装汉化.cmd」。
+
+卸载汉化
+双击「卸载汉化.cmd」。
+
+适用版本
+Steam Build 20290022
+Steam Windows
+
+汉化内容
+简体中文界面、对白、任务、教程、邮件及部分图片文字，保留原版配音。
+
+说明
+本补丁使用 AI 辅助翻译，请适当降低预期。
+
+发布日期：2026-12-05
+
+更新日志
+- v1.0（2026-12-01）：首次发布
+- v1.1（2026-12-05）：放大角色特质及研究说明正文。补齐角色外观、门禁、任务日志、时间面板、轨道、无人机、建造、交易等界面的漏翻。

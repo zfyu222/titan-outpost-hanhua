@@ -1,0 +1,19 @@
+{
+  "avatar_labels": {
+    "Head Shape": "头型", "Head": "头部", "Ears": "耳朵", "Nose": "鼻子", "Jawline": "下颌", "Cheekbones": "颧骨", "Mouth": "嘴部", "Eyes": "眼睛", "Eyes Color": "瞳色",
+    "Skin Color": "肤色", "Hair Color": "发色", "Hair Style": "发型", "Beard Style": "胡须样式", "Beard Color": "胡须颜色",
+    "Torso": "躯干", "Arms": "手臂", "Legs": "腿部", "Head Size": "头部大小", "Head Width": "头部宽度", "Forehead Size": "前额大小", "Forehead Position": "前额位置", "Neck Thickness": "颈部粗细",
+    "Ears Size": "耳朵大小", "Ears Position": "耳朵位置", "Ears Rotation": "耳朵角度", "Nose Size": "鼻子大小", "Nose Curve": "鼻梁曲度", "Nose Inclination": "鼻子倾角", "Nose Position": "鼻子位置", "Nose Pronounced": "鼻子突出度", "Nose Flatten": "鼻子扁平度",
+    "Chin Size": "下巴大小", "Chin Pronounced": "下巴突出度", "Chin Position": "下巴位置", "Mandible Size": "下颌大小", "Jaws Size": "颌部大小", "Jaws Position": "颌部位置", "Cheek Size": "脸颊大小", "Cheek Position": "脸颊位置", "Low Cheek Pronounced": "下脸颊突出度", "Low Cheek Position": "下脸颊位置",
+    "Lips Size": "嘴唇大小", "Mouth Size": "嘴部大小", "Eye Rotation": "眼睛角度", "Eye Size": "眼睛大小", "Eye Spacing": "眼距",
+    "Height": "身高", "Upper Weight": "上身胖瘦", "Upper Muscle": "上身肌肉", "Waist": "腰围", "Belly": "腹部", "Breast Size": "胸部大小", "Hands Size": "手掌大小", "Arm Width": "手臂粗细", "Arm Length": "手臂长度", "Forearm Length": "前臂长度", "Forearm Width": "前臂粗细", "Gluteus Size": "臀部大小", "Legs Size": "腿部粗细", "Lower Weight": "下身胖瘦", "Lower Muscle": "下身肌肉", "Feet Size": "脚部大小", "Leg Separation": "双腿间距"
+  },
+  "door_prompts": {
+    "level2": [10254, 0, 10255, "Can't get there. Unlock the door using the generator panel.", "无法到达。请在发电机面板上解锁这扇门。"],
+    "level15": [16450, 2, 16451, "You can't get there. Open the door first.", "无法到达。请先打开门。"]
+  },
+  "trait_text_ids": {
+    "level1": [20431, 21141, 21495, 21757, 21792, 23098, 25555, 26492, 26715, 27448, 27996, 29644],
+    "level6": [21806, 21864, 22642, 23002, 23104, 23132]
+  }
+}
